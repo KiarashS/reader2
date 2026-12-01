@@ -12,12 +12,22 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=395601",
+          "author": "Preethi",
+          "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "publishedOn": "2026-11-30T14:51:09.000Z",
+          "wordCount": 3084,
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398761",
           "author": "Geoff Graham",
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
           "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2448,
+          "wordCount": 2535,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         },
@@ -27,7 +37,7 @@
           "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
           "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1721,
+          "wordCount": 1714,
           "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
@@ -42,7 +52,7 @@
           "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
           "publishedOn": "2026-11-25T14:06:34.000Z",
-          "wordCount": 3493,
+          "wordCount": 3483,
           "title": "Style Queries as Conditional Modifiers",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
@@ -57,7 +67,7 @@
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-frontend-fallbacks/",
           "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3314,
+          "wordCount": 3427,
           "title": "Using Fallbacks for a Robust Front-End",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
         },
@@ -67,7 +77,7 @@
           "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/dev-material-archive/",
           "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1873,
+          "wordCount": 1910,
           "title": "Dev Material Archive",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
         },
@@ -77,7 +87,7 @@
           "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
           "publishedOn": "2026-11-20T15:03:47.000Z",
-          "wordCount": 2546,
+          "wordCount": 2539,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
         },
@@ -87,7 +97,7 @@
           "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
           "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3933,
+          "wordCount": 3926,
           "title": "scroll-state()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -97,7 +107,7 @@
           "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/when-everything-has-changed/",
           "publishedOn": "2026-11-18T14:55:21.000Z",
-          "wordCount": 4787,
+          "wordCount": 4959,
           "title": "When Everything Has Changed, What Do We Do Next?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
         },
@@ -107,7 +117,7 @@
           "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
           "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3732,
+          "wordCount": 3722,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         },
@@ -117,7 +127,7 @@
           "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
           "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2983,
+          "wordCount": 2976,
           "title": "10 Big Ol’ 2027 Black Friday Deals",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
         },
@@ -127,7 +137,7 @@
           "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/beyond-12-columns/",
           "publishedOn": "2026-11-12T16:06:55.000Z",
-          "wordCount": 3717,
+          "wordCount": 3751,
           "title": "Beyond 12 Columns: Designing Layouts With Personality",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
         },
@@ -137,7 +147,7 @@
           "description": "Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?\nCSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-using-declarations-just-once/",
           "publishedOn": "2026-11-10T16:42:18.000Z",
-          "wordCount": 3005,
+          "wordCount": 2998,
           "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
         },
@@ -147,7 +157,7 @@
           "description": "Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.\nCSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-tricks-version-20/",
           "publishedOn": "2026-11-09T15:49:48.000Z",
-          "wordCount": 5153,
+          "wordCount": 5344,
           "title": "CSS-Tricks, Version 20",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-20-theme-tiggle.mp4",
@@ -162,19 +172,9 @@
           "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-tricks-redesign-preview/",
           "publishedOn": "2026-11-06T18:52:59.000Z",
-          "wordCount": 2474,
+          "wordCount": 2467,
           "title": "RSS Club: CSS-Tricks Redesign Preview",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396817",
-          "author": "Stu Robson",
-          "description": "Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.\nTaming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/taming-typography-modern-css-reset/",
-          "publishedOn": "2026-11-05T14:55:31.000Z",
-          "wordCount": 5112,
-          "title": "Taming Typography: Building a Modern CSS Reset",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/02/text-wrap.png"
         }
       ]
     },
@@ -183,6 +183,36 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
+          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": 6223,
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "publishedOn": "2026-11-30T10:00:00.000Z",
+          "wordCount": 4692,
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
@@ -219,7 +249,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6063,
+          "wordCount": 6057,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -249,7 +279,7 @@
           "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
           "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
           "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6881,
+          "wordCount": 6883,
           "title": "Making Immersive LLM Chat Experiences More Accessible",
           "enclosure": {
             "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
@@ -264,7 +294,7 @@
           "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
           "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
           "publishedOn": "2026-11-03T10:00:00.000Z",
-          "wordCount": 7003,
+          "wordCount": 6994,
           "title": "Modern CSS Might Make Your Front-End More Complex",
           "enclosure": {
             "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
@@ -272,21 +302,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "Let’s kick of November with a new collection of desktop wallpapers! Designed by creatives from across the globe, the wallpapers come in a variety of screen resolutions and can be downloaded for free. Enjoy!",
-          "link": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "publishedOn": "2026-10-31T08:00:00.000Z",
-          "wordCount": 4535,
-          "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
-          "enclosure": {
-            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png"
         }
       ]
     },
@@ -295,6 +310,26 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b0e018d2cb66b3df319a012",
+          "author": "Sameer Qaiser",
+          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
+          "publishedOn": "2026-11-30T23:06:53.000Z",
+          "wordCount": 2187,
+          "title": "How to Build a Secure Password Generator with Python",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
+        },
+        {
+          "id": "6b0d8efba84f8b699f29755c",
+          "author": "Abanoub Kerols",
+          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+          "publishedOn": "2026-11-30T14:58:03.000Z",
+          "wordCount": 16358,
+          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
+        },
         {
           "id": "6b0740e9d9c19e6e465e6cbf",
           "author": "Shradha Puri",
@@ -321,7 +356,7 @@
           "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
           "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
           "publishedOn": "2026-11-25T00:14:03.000Z",
-          "wordCount": 6569,
+          "wordCount": 6574,
           "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
         },
@@ -331,7 +366,7 @@
           "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
           "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
           "publishedOn": "2026-11-24T22:32:36.000Z",
-          "wordCount": 4948,
+          "wordCount": 4949,
           "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
         },
@@ -341,7 +376,7 @@
           "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
           "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
           "publishedOn": "2026-11-24T15:54:49.000Z",
-          "wordCount": 1588,
+          "wordCount": 1582,
           "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
           "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
         },
@@ -351,7 +386,7 @@
           "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
           "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
           "publishedOn": "2026-11-23T15:17:35.000Z",
-          "wordCount": 3269,
+          "wordCount": 3271,
           "title": "How to Use the GitHub CLI with GitHub Actions",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
         },
@@ -374,26 +409,6 @@
           "wordCount": 2407,
           "title": "AI Network Firewalls for Enterprise Security Architecture",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
-        },
-        {
-          "id": "6b009404336f5868385eb26f",
-          "author": "Chosen Vincent",
-          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
-          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
-          "publishedOn": "2026-11-20T18:40:04.000Z",
-          "wordCount": 5844,
-          "title": "How to Write an API Migration Guide (With a Real Example)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
-        },
-        {
-          "id": "6aff718ab7bbd995ee693880",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
-          "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
-          "publishedOn": "2026-11-19T22:00:42.000Z",
-          "wordCount": 4898,
-          "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/17f495db-a70b-427b-a69d-4b200d573081.png"
         }
       ]
     },
@@ -457,7 +472,7 @@
           "description": "TaskTracker is a component in the Spargine Dev Tool that enhances task management for noncritical background operations. It enables tracking, logging, and waiting for tasks to complete before application shutdown. The API supports dependency injection and offers various methods to register and monitor tasks, ensuring efficient handling of background processes and exceptions.",
           "link": "https://dotnettips.com/2026/11/29/managing-background-tasks-with-spargine-tasktracker/",
           "publishedOn": "2026-11-29T07:00:00.000Z",
-          "wordCount": 5824,
+          "wordCount": 5823,
           "title": "Managing Background Tasks with Spargine TaskTracker",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/ChatGPT-Image-Sep-30-2026-10_13_57-AM.png?fit=1200%2C800&ssl=1"
         },
@@ -467,7 +482,7 @@
           "description": "Counting rows may seem simple, but the data-access approach can affect both execution time and memory allocations. This benchmark compares Entity Framework Core, compiled EF Core queries, and direct ADO.NET with SQLite to reveal which approach handles frequently executed count operations most efficiently.",
           "link": "https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/",
           "publishedOn": "2026-11-22T07:00:00.000Z",
-          "wordCount": 3212,
+          "wordCount": 3205,
           "title": "Database Performance: Counting Rows with EF Core vs. ADO.NET",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-15-2026-01_09_25-PM.png?fit=1200%2C800&ssl=1"
         },
@@ -477,7 +492,7 @@
           "description": "Connection pooling significantly enhances database operation efficiency by reusing existing connections, reducing setup time. In SQLite benchmarks, pooling achieved up to an 11× speedup under heavy concurrency. While beneficial for applications with frequent connections, pooling should be enabled by default, with exceptions for specific cases requiring immediate connection release.",
           "link": "https://dotnettips.com/2026/11/15/database-performance-up-to-11x-faster-workloads-with-connection-pooling/",
           "publishedOn": "2026-11-15T07:00:00.000Z",
-          "wordCount": 3364,
+          "wordCount": 3429,
           "title": "Database Performance: Up to 11× Faster Workloads with Connection Pooling",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-13-2026-09_13_19-AM.png?fit=1200%2C800&ssl=1"
         },
@@ -547,6 +562,26 @@
       "feedUrl": "https://www.alvinashcraft.com/feed/",
       "siteUrl": "https://alvinashcraft.com",
       "articles": [
+        {
+          "id": "https://alvinashcraft.com/2026/12/01/dew-drop-december-1-2026-4803/",
+          "author": "Alvin Ashcraft",
+          "description": "Top Links\nEverything released in November 2026 for Azure Developer CLI (Kristen Womack)\nBuild for What’s Next: A New Compatibility Model for Visual Studio Extensions (Mark Downie & Tina Schrepfer (LI))\nEF Core Multiple Result Sets with Stored Procedures (Khalid Abuhakmeh)\nEnterpr…",
+          "link": "https://alvinashcraft.com/2026/12/01/dew-drop-december-1-2026-4803/",
+          "publishedOn": "2026-12-01T11:41:21.000Z",
+          "wordCount": 97,
+          "title": "Dew Drop - December 1, 2026 (#4803)",
+          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
+        },
+        {
+          "id": "https://alvinashcraft.com/2026/11/30/dew-drop-november-30-2026-4802/",
+          "author": "Alvin Ashcraft",
+          "description": "Top Links\nC# Reactor UI Everywhere and WebGPU Demystified For .NET Apps (Sam Basu)\nLenny's Podcast - Coding is solved—now what do we do? (Lenny Rachitsky & Simon Willison)\nHow to Update a Scaffolded .NET Application Without Overwriting Your Code (Christopher D. Cavell)\nCreate and…",
+          "link": "https://alvinashcraft.com/2026/11/30/dew-drop-november-30-2026-4802/",
+          "publishedOn": "2026-11-30T11:32:21.000Z",
+          "wordCount": 97,
+          "title": "Dew Drop - November 30, 2026 (#4802)",
+          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
+        },
         {
           "id": "https://alvinashcraft.com/2026/11/27/dew-drop-november-27-2026-4801/",
           "author": "Alvin Ashcraft",
@@ -726,26 +761,6 @@
           "wordCount": 97,
           "title": "Dew Drop - November 4, 2026 (#4785)",
           "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
-        },
-        {
-          "id": "https://alvinashcraft.com/2026/11/03/dew-drop-november-3-2026-4784/",
-          "author": "Alvin Ashcraft",
-          "description": "Top Links\nTechBash 2027 - Save the Date (TechBash Team)\nMaking the migration affordable (Mark Downie)\nNine engineers, 1,211 pull requests in a day: Lessons from building Copilot Cowork (Bas Brekelmans)\nWhat is tool calling in AI? Build a simple .NET example (Ali Hamza Ansari)\nThe…",
-          "link": "https://alvinashcraft.com/2026/11/03/dew-drop-november-3-2026-4784/",
-          "publishedOn": "2026-11-03T11:31:59.000Z",
-          "wordCount": 97,
-          "title": "Dew Drop - November 3, 2026 (#4784)",
-          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
-        },
-        {
-          "id": "https://alvinashcraft.com/2026/11/02/dew-drop-november-2-2026-4783/",
-          "author": "Alvin Ashcraft",
-          "description": "Top Links\nEverything released in October 2026 for Azure Developer CLI (Kristen Womack)\nYour content, your choice: clearer preferences for training and grounding (Bing Team)\n.NET MAUI on the Web - and Most of Shiny Controls Just Works (Allan Ritchie)\nDoes ‘eval’ in the workspace p…",
-          "link": "https://alvinashcraft.com/2026/11/02/dew-drop-november-2-2026-4783/",
-          "publishedOn": "2026-11-02T11:33:26.000Z",
-          "wordCount": 97,
-          "title": "Dew Drop - November 2, 2026 (#4783)",
-          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
         }
       ]
     },
@@ -761,12 +776,22 @@
       "siteUrl": "https://blog.maartenballiauw.be/",
       "articles": [
         {
+          "id": "https://blog.maartenballiauw.be/posts/2026-12-01-ioptions-ioptionssnapshot-ioptionsmonitor-which-one-when/",
+          "author": null,
+          "description": "IOptions is a singleton, IOptionsSnapshot is per request, IOptionsMonitor tracks changes. Which to inject, captive dependencies and named options.",
+          "link": "https://blog.maartenballiauw.be/posts/2026-12-01-ioptions-ioptionssnapshot-ioptionsmonitor-which-one-when/",
+          "publishedOn": "2026-12-01T07:00:00.000Z",
+          "wordCount": 1974,
+          "title": "IOptions vs IOptionsSnapshot vs IOptionsMonitor in .NET",
+          "imageUrl": "https://blog.maartenballiauw.be/posts/2026-12-01-ioptions-ioptionssnapshot-ioptionsmonitor-which-one-when/index.png"
+        },
+        {
           "id": "https://blog.maartenballiauw.be/posts/2019-08-27-what-happens-after-submitting-call-for-papers/",
           "author": null,
           "description": "A call for papers (CFP) invites speakers to submit talks to a conference. Here is what happens after you submit, from committee to acceptance or rejection.",
           "link": "https://blog.maartenballiauw.be/posts/2019-08-27-what-happens-after-submitting-call-for-papers/",
           "publishedOn": "2026-11-18T08:00:00.000Z",
-          "wordCount": 4119,
+          "wordCount": 4131,
           "title": "Call for Papers meaning: what happens after you submit",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2019-08-27-what-happens-after-submitting-call-for-papers/index.png"
         },
@@ -776,7 +801,7 @@
           "description": "Deserialize JSON into derived or abstract types: $type discriminators, [JsonPolymorphic] in .NET 7+, and a custom JsonConverter for legacy payloads.",
           "link": "https://blog.maartenballiauw.be/posts/2020-01-29-deserializing-json-into-polymorphic-classes-with-systemtextjson/",
           "publishedOn": "2026-11-18T08:00:00.000Z",
-          "wordCount": 2652,
+          "wordCount": 2655,
           "title": "System.Text.Json polymorphic deserialization in .NET",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2020-01-29-deserializing-json-into-polymorphic-classes-with-systemtextjson/index.png"
         },
@@ -786,7 +811,7 @@
           "description": "Before C# 15, C# had no discriminated unions. How ASP.NET Core Results fakes one with implicit operators, and when to use OneOf or F# instead.",
           "link": "https://blog.maartenballiauw.be/posts/2023-09-18-discriminated-unions-in-csharp/",
           "publishedOn": "2026-11-18T08:00:00.000Z",
-          "wordCount": 1655,
+          "wordCount": 1658,
           "title": "Discriminated unions in C# before C# 15: the workarounds",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2023-09-18-discriminated-unions-in-csharp/index.png"
         },
@@ -796,7 +821,7 @@
           "description": "Duende IdentityServer is an OAuth 2.0 and OpenID Connect SDK for ASP.NET Core. What it does, how it differs from ASP.NET Core Identity, and when to skip it.",
           "link": "https://blog.maartenballiauw.be/posts/2026-06-11-what-is-identityserver-and-when-do-you-need-it/",
           "publishedOn": "2026-11-18T08:00:00.000Z",
-          "wordCount": 2150,
+          "wordCount": 2153,
           "title": "Duende IdentityServer: what it is and when you need it",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2026-06-11-what-is-identityserver-and-when-do-you-need-it/index.png"
         },
@@ -806,7 +831,7 @@
           "description": "What MCP authorization looks like when AI agents call APIs directly, and whether agent auth still needs DCR or CIMD.",
           "link": "https://blog.maartenballiauw.be/posts/2026-11-10-utcp-auth-dcr-cimd-musings/",
           "publishedOn": "2026-11-10T08:00:00.000Z",
-          "wordCount": 3527,
+          "wordCount": 3530,
           "title": "UTCP vs MCP: what happens to agent auth without a server in the middle?",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2026-11-10-utcp-auth-dcr-cimd-musings/index.png"
         },
@@ -816,7 +841,7 @@
           "description": "PartitionKey picks the partition and RowKey identifies an entity within it. How to choose both in Azure Table Storage and Cosmos DB for Table, with C# code.",
           "link": "https://blog.maartenballiauw.be/posts/2012-10-08-what-partitionkey-and-rowkey-are-for-in-windows-azure-table-storage/",
           "publishedOn": "2026-11-09T08:00:00.000Z",
-          "wordCount": 2509,
+          "wordCount": 2512,
           "title": "PartitionKey and RowKey in Azure Table Storage explained",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2012-10-08-what-partitionkey-and-rowkey-are-for-in-windows-azure-table-storage/index.png"
         },
@@ -826,7 +851,7 @@
           "description": "How to validate an anti forgery token in ASP.NET Core with [ValidateAntiForgeryToken], and unit test that every POST action has it, plus Rider navigation.",
           "link": "https://blog.maartenballiauw.be/posts/2019-01-11-unit-testing-for-validateantiforgerytoken-and-clever-navigation-in-the-resharper-rider-test-runner/",
           "publishedOn": "2026-11-09T08:00:00.000Z",
-          "wordCount": 2549,
+          "wordCount": 2552,
           "title": "ValidateAntiForgeryToken in ASP.NET Core: unit test for it",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2019-01-11-unit-testing-for-validateantiforgerytoken-and-clever-navigation-in-the-resharper-rider-test-runner/index.png"
         },
@@ -836,7 +861,7 @@
           "description": "Run the Azurite storage emulator in Docker, keep blobs and queues local to each solution with a volume mount, and start it from a Rider run configuration.",
           "link": "https://blog.maartenballiauw.be/posts/2020-06-09-run-azurite-in-docker-with-rider-and-keep-azure-storage-data-local-to-a-solution/",
           "publishedOn": "2026-11-09T08:00:00.000Z",
-          "wordCount": 1710,
+          "wordCount": 1713,
           "title": "Run Azurite storage emulator in Docker with Rider",
           "imageUrl": "https://blog.maartenballiauw.be/posts/2020-06-09-run-azurite-in-docker-with-rider-and-keep-azure-storage-data-local-to-a-solution/index.png"
         }
@@ -863,9 +888,9 @@
           "description": "In&nbsp;Microsoft Ignite 2026,&nbsp;there are a lot of new announcements for Azure Functions:&nbsp;What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026.One of them is the\n  Durable Task extension for Microsoft Agent Framework going GA.\n\n\n\n  Earlier I blogged about running agents on Azure Functions\n  (with Durable Functions,\n  with Durable Task Scheduler)\n  and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html",
           "publishedOn": "2026-11-22T05:06:00.000Z",
-          "wordCount": 5313,
+          "wordCount": null,
           "title": "Microsoft Agent Framework: Durable Workflows on Azure Functions with .NET",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7_uwqFlZ9xrPF6BJtto01U7XY1M1urjyVJF2_VUWJlPIfqMTdGMqmxS2qLPX0yRvSAvQDLNIAWkDsJUYq8u-gJ4EfpI_RA8odoaS_0S5mmRo8TN8Fr04TfEWfxkx0w_Z23oCXfzFO_m9v39yu2-IHhuCtUZ_9HJwFzX65Ngye3IfPPL4oVTXgFpvAIds/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html",
@@ -873,7 +898,7 @@
           "description": "In this post, let's have a look at the Azure DevOps Pipelines Preview REST API, and how we can use it to validate a YAML pipeline without actually running it.\nThe only way to know what a YAML pipeline really turns into is usually to queue it. The Preview API does a dry run instead: Azure DevOps compiles the YAML exactly as it would for a real run, and gives us back the final YAML. Nothing is",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html",
           "publishedOn": "2026-11-18T05:08:00.000Z",
-          "wordCount": 4592,
+          "wordCount": null,
           "title": "Azure DevOps: Dry Run a Pipeline with the Preview REST API",
           "imageUrl": null
         },
@@ -883,9 +908,9 @@
           "description": "In this post, let's have a look at dotnet-http-file, a small\n  .NET tool I put together that runs Visual Studio .http files\n  from the command line.\n\n\n\n  I use .http files a lot. They live next to the code, they are plain\n  text and they are easy to share. But they only run inside the IDE. I wanted to\n  run the same files from a terminal, from a script, on Windows, Linux or macOS,\n  without",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html",
           "publishedOn": "2026-11-15T08:08:33.891Z",
-          "wordCount": 4641,
+          "wordCount": null,
           "title": "Introducing dotnet-http-file: Run Visual Studio .http Files from the Command Line",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIVZp2ycFNp5ZpyxnHvFvsyEOwXPkTTj0Ak6V4U0P5oX1qHFI2mzK3gy8Nu-8t_mVF5LfLEYJ9T7cx2LsRyaE1jAQ44J3N_ORi3UfzHWiUKuV6atVNHAqXH31uR4JLJfMgbN88lDb_XJHSBsqzzgBmrl8vJ5O3OPDoaxyB1za6YKx0jsNzTISWYL5vVYE/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         }
       ]
     },
@@ -1061,18 +1086,7 @@
       "title": "Code with Dan",
       "feedUrl": "https://blog.codewithdan.com/rss.xml",
       "siteUrl": "https://blog.codewithdan.com/",
-      "articles": [
-        {
-          "id": "https://blog.codewithdan.com/building-agent-buddy-with-github-copilot/",
-          "author": null,
-          "description": "",
-          "link": "https://blog.codewithdan.com/building-agent-buddy-with-github-copilot/",
-          "publishedOn": "2026-10-31T06:46:01.000Z",
-          "wordCount": 3074,
-          "title": "Giving my AI coding agents a face with Agent Buddy",
-          "imageUrl": "https://blog.codewithdan.com/images/blog/building-agent-buddy-with-github-copilot/agent-buddy-hero.webp"
-        }
-      ]
+      "articles": []
     }
   ],
   "cliVersion": "1.15.1"
