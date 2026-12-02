@@ -2,10 +2,113 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-01T15:33:39.242Z</updated>
+    <updated>2026-12-02T21:09:12.274Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Use SQLAlchemy ORM to Work with Databases in Python]]></title>
+        <id>6b1049f4ae28eaa526daa1aa</id>
+        <link href="https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/"/>
+        <updated>2026-12-02T16:40:20.000Z</updated>
+        <summary type="html"><![CDATA[Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje]]></summary>
+        <author>
+            <name>Bala Priya C</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
+        <id>https://css-tricks.com/?p=396152</id>
+        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
+        <updated>2026-12-02T15:03:43.000Z</updated>
+        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
+@font-face {
+  font-family: "NewFont";
+  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
+  font-display: swap;
+  font-weight: 200 700;
+}
+It’s declared on …
+Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dew Drop - December 2, 2026 (#4804)]]></title>
+        <id>https://alvinashcraft.com/2026/12/02/dew-drop-december-2-2026-4804/</id>
+        <link href="https://alvinashcraft.com/2026/12/02/dew-drop-december-2-2026-4804/"/>
+        <updated>2026-12-02T11:41:43.000Z</updated>
+        <summary type="html"><![CDATA[Top Links
+Azure SDK Release (November 2026) (Sandeep Sen)
+BoldCreate: From Backlog to Pull Request with AI Agents (Yuvaraj Mohan)
+Build a .NET decision agent with Microsoft Agent Framework and Foundry (Bruno Capuano)
+Scott & Mark Learn To… Sysinternals 30th Anniversary (Sc…]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Boost Your .NET Projects with Spargine: Atomic File Writes and Fallback Reads]]></title>
+        <id>https://dotnettips.com/?p=19566</id>
+        <link href="https://dotnettips.com/2026/12/02/boost-your-net-projects-with-spargine-atomic-file-writes-and-fallback-reads/"/>
+        <updated>2026-12-02T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Spargine’s FileInfoExtensions provides reliable text-file handling with UTF-8 defaults. WriteAllTextAtomic and CreateTempFileThenMove stage content in a temporary file before replacing the destination, preventing incomplete files. ReadAllTextSafe returns practical fallback text when files are missing or inaccessible. Use explicit error handling when distinguishing missing files from permission failures is necessary.]]></summary>
+        <author>
+            <name>David (dotNetDave) McCarter</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Things That Caught My Attention Last Week - November 30]]></title>
+        <id>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026</id>
+        <link href="http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026"/>
+        <updated>2026-12-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p><img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"></p>]]></summary>
+        <author>
+            <name>Peter Ritchie's Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[alpha()]]></title>
+        <id>https://css-tricks.com/?page_id=398844</id>
+        <link href="https://css-tricks.com/almanac/functions/a/alpha/"/>
+        <updated>2026-12-01T17:39:54.000Z</updated>
+        <summary type="html"><![CDATA[The CSS alpha() function takes a relative color and adds transparency to it.
+alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Social Engineering Attacks work and How to Defend Against Them]]></title>
+        <id>6b0efd53f95e25e6b6366733</id>
+        <link href="https://www.freecodecamp.org/news/social-engineering-attacks-developers/"/>
+        <updated>2026-12-01T17:01:07.000Z</updated>
+        <summary type="html"><![CDATA[Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Standardize Healthcare Data Using OMOP CDM and PySpark]]></title>
+        <id>6b0ef9214de318dc98dd0ba7</id>
+        <link href="https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/"/>
+        <updated>2026-12-01T16:43:13.000Z</updated>
+        <summary type="html"><![CDATA[Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d]]></summary>
+        <author>
+            <name>Lakshmi Mahabaleshwara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Learn Cybersecurity for Back End Developers]]></title>
+        <id>6b0eec38d8ddb3a3496c77d9</id>
+        <link href="https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/"/>
+        <updated>2026-12-01T15:48:08.000Z</updated>
+        <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dew Drop - December 1, 2026 (#4803)]]></title>
         <id>https://alvinashcraft.com/2026/12/01/dew-drop-december-1-2026-4803/</id>
@@ -220,16 +323,6 @@ Copilot at Microsoft Ignite: Expand…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam]]></title>
-        <id>6b05b3498a6cb0ff981c0f3f</id>
-        <link href="https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/"/>
-        <updated>2026-11-24T15:54:49.000Z</updated>
-        <summary type="html"><![CDATA[The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o]]></summary>
-        <author>
-            <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Dew Drop - November 24, 2026 (#4799)]]></title>
         <id>https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/</id>
         <link href="https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/"/>
@@ -260,36 +353,6 @@ Introducing the Syncfusion .NET Document Chunking Library for AI Applications (K
         <summary type="html"><![CDATA[<p><img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"></p>]]></summary>
         <author>
             <name>Peter Ritchie's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Use the GitHub CLI with GitHub Actions]]></title>
-        <id>6b04590fe116d564954b31ad</id>
-        <link href="https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/"/>
-        <updated>2026-11-23T15:17:35.000Z</updated>
-        <summary type="html"><![CDATA[GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing]]></summary>
-        <author>
-            <name>Rajdeep Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package]]></title>
-        <id>6b04581bc6f7393e301ba3cd</id>
-        <link href="https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/"/>
-        <updated>2026-11-23T15:13:31.000Z</updated>
-        <summary type="html"><![CDATA[Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl]]></summary>
-        <author>
-            <name>Chidiebere Njoku</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Network Firewalls for Enterprise Security Architecture]]></title>
-        <id>6b0457f1f1e50f6d0a06ec3f</id>
-        <link href="https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/"/>
-        <updated>2026-11-23T15:12:49.000Z</updated>
-        <summary type="html"><![CDATA[Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An]]></summary>
-        <author>
-            <name>Manish Shivanandhan</name>
         </author>
     </entry>
     <entry>
@@ -734,17 +797,6 @@ Microsoft Foundry with Adrian …]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[CSS-Tricks, Version 20]]></title>
-        <id>https://css-tricks.com/?p=397812</id>
-        <link href="https://css-tricks.com/css-tricks-version-20/"/>
-        <updated>2026-11-09T15:49:48.000Z</updated>
-        <summary type="html"><![CDATA[Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.
-CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Dew Drop - November 9, 2026 (#4788)]]></title>
         <id>https://alvinashcraft.com/2026/11/09/dew-drop-november-9-2026-4788/</id>
         <link href="https://alvinashcraft.com/2026/11/09/dew-drop-november-9-2026-4788/"/>
@@ -799,17 +851,6 @@ Desk…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[RSS Club: CSS-Tricks Redesign Preview]]></title>
-        <id>https://css-tricks.com/?p=397890</id>
-        <link href="https://css-tricks.com/css-tricks-redesign-preview/"/>
-        <updated>2026-11-06T18:52:59.000Z</updated>
-        <summary type="html"><![CDATA[Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.
-RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Dew Drop - November 6, 2026 (#4787)]]></title>
         <id>https://alvinashcraft.com/2026/11/06/dew-drop-november-6-2026-4787/</id>
         <link href="https://alvinashcraft.com/2026/11/06/dew-drop-november-6-2026-4787/"/>
@@ -858,21 +899,6 @@ Bringing iPhone Duo APIs to .NET MAUI (Pieter Nijs)
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dew Drop - November 4, 2026 (#4785)]]></title>
-        <id>https://alvinashcraft.com/2026/11/04/dew-drop-november-4-2026-4785/</id>
-        <link href="https://alvinashcraft.com/2026/11/04/dew-drop-november-4-2026-4785/"/>
-        <updated>2026-11-04T11:30:28.000Z</updated>
-        <summary type="html"><![CDATA[Top Links
-Delivering Skills in NuGet packages (Richard Lander)
-My Favorite Undocumented Feature in SQL MCP Server (Jerry Nixon)
-Raising the bar for 8 GB Windows 11 PCs: what’s improved and how to get it (Pavan Davuluri)
-Get Ready for .NET Conf 2026! (.NET Team)
-Introducing Tiny C…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[AI Learnings from Upgrading My Blog]]></title>
         <id>https://rehansaeed.com/ai-learnings-from-upgrading-my-blog/</id>
         <link href="https://rehansaeed.com/ai-learnings-from-upgrading-my-blog/"/>
@@ -900,29 +926,6 @@ Introducing Tiny C…]]></summary>
         <summary type="html"><![CDATA[In this post I look at how the different `LazyThreadSafetyMode` values work with `Lazy`, and how exceptions are handled for each mode]]></summary>
         <author>
             <name>Andrew Lock</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing Copenhagen - a Q# Explorer in the Browser]]></title>
-        <id>https://www.strathweb.com/2026/11/introducing-copenhagen-a-qsharp-explorer-in-the-browser/</id>
-        <link href="https://www.strathweb.com/2026/11/introducing-copenhagen-a-qsharp-explorer-in-the-browser/"/>
-        <updated>2026-11-01T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[For the past several months I have been working, mostly in the evenings, on an application which collects in one place the various things I would have wanted to have at hand when I first started writing Q#. It is called Copenhagen, it is available at copenhagen.strathweb.com, and it is, in the simplest possible terms, a Q# explorer. It has a playground with an editor and a debugger, a set of guided notebooks, a course of short lessons with exercises that check the learner’s code, and a section in which recent quant-ph papers are reproduced in Q#, at least to the extent that is possible on a laptop or a phone.
-Everything runs locally. The Q# compiler and simulator are the official ones from the QDK, compiled to WebAssembly, so there is no server executing the programs, nothing to install and no account to create, and after the first visit the whole application works offline as well.]]></summary>
-        <author>
-            <name>Archive on Strathweb. A free flowing tech monologue.</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Binary and JSON Compression in .NET:  Brotli vs. LZ4]]></title>
-        <id>https://dotnettips.com/?p=18590</id>
-        <link href="https://dotnettips.com/2026/11/01/binary-and-json-compression-in-net-brotli-vs-lz4/"/>
-        <updated>2026-11-01T06:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Choosing the right compression algorithm in .NET involves more than simply selecting the option that produces the smallest payload. Compression speed, decompression time, memory allocations, data format, and network conditions can all affect overall application performance.
-
-This article compares Brotli and LZ4 across binary and JSON workloads, explores how their compression levels behave, and explains the trade-offs developers should evaluate before choosing a strategy for performance-critical applications.]]></summary>
-        <author>
-            <name>David (dotNetDave) McCarter</name>
         </author>
     </entry>
 </feed>
