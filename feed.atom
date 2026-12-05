@@ -2,10 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-04T00:45:54.415Z</updated>
+    <updated>2026-12-05T07:11:25.781Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback]]></title>
+        <id>6b12e984073299abb7ab6515</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"/>
+        <updated>2026-12-04T16:25:40.000Z</updated>
+        <summary type="html"><![CDATA[In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t]]></summary>
+        <author>
+            <name>Shubham Katara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents]]></title>
+        <id>6b12e0ed768a9caa64ccefe1</id>
+        <link href="https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/"/>
+        <updated>2026-12-04T15:49:01.000Z</updated>
+        <summary type="html"><![CDATA[Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Strings in text-overflow: A Win for Truncated Text!]]></title>
+        <id>https://css-tricks.com/?p=398723</id>
+        <link href="https://css-tricks.com/css-text-overflow-strings/"/>
+        <updated>2026-12-04T14:58:11.000Z</updated>
+        <summary type="html"><![CDATA[What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. 
+Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dew Drop - December 4, 2026 (#4806)]]></title>
+        <id>https://alvinashcraft.com/2026/12/04/dew-drop-december-4-2026-4806/</id>
+        <link href="https://alvinashcraft.com/2026/12/04/dew-drop-december-4-2026-4806/"/>
+        <updated>2026-12-04T11:45:59.000Z</updated>
+        <summary type="html"><![CDATA[Top Links
+Give your team a paved path with Aspire configuration sources (James Newton-King)
+Performance Improvements in Uno Platform 7.0 (Martin Zikmund)
+Make your next learning decision count with Pluralsight (James Rempt)
+How to Still be a Developer Five Years from Now (Matthew…]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Much Better Q# Skill for AI Agents in the QDK - and the Benchmark Behind It]]></title>
+        <id>https://www.strathweb.com/2026/12/a-much-better-qsharp-skill-for-ai-agents-in-the-qdk/</id>
+        <link href="https://www.strathweb.com/2026/12/a-much-better-qsharp-skill-for-ai-agents-in-the-qdk/"/>
+        <updated>2026-12-04T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Anyone who has asked a language model to write Q# will have noticed, that the result quite often does not compile. The interesting part is the reason. In most cases the quantum logic is perfectly fine and what fails is the language itself, because the model writes the Q# it remembers from before the QDK was rewritten in 2024.
+Over the past few weeks I built a benchmark to measure this, and then used it to rework the Q# part of the programming skill that the QDK ships for AI coding agents. The pull request was reviewed and merged by the QDK team this week, so the reworked skill will be part of the next release of the QDK extension for VS Code. On exercises that the new text was never tuned on, it takes gpt-6-luna from 84.7% of correct answers with the previous skill to 92.5%, while without any skill at all the same model manages 72.2%.]]></summary>
+        <author>
+            <name>Archive on Strathweb. A free flowing tech monologue.</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Localize a React App for German-Speaking Users with i18next]]></title>
+        <id>6b120e2e36eb2314b84420d5</id>
+        <link href="https://www.freecodecamp.org/news/localize-react-app-german-i18next/"/>
+        <updated>2026-12-04T00:49:50.000Z</updated>
+        <summary type="html"><![CDATA[If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Deploy Genkit Apps on Cloudflare Workers]]></title>
         <id>6b119ff79e7a3c1966d84f64</id>
@@ -198,26 +264,6 @@ Enterpr…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Secure Password Generator with Python]]></title>
-        <id>6b0e018d2cb66b3df319a012</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/"/>
-        <updated>2026-11-30T23:06:53.000Z</updated>
-        <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
-        <author>
-            <name>Sameer Qaiser</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS]]></title>
-        <id>6b0d8efba84f8b699f29755c</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/"/>
-        <updated>2026-11-30T14:58:03.000Z</updated>
-        <summary type="html"><![CDATA[Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure]]></summary>
-        <author>
-            <name>Abanoub Kerols</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
         <id>https://css-tricks.com/?p=395601</id>
         <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
@@ -297,16 +343,6 @@ Do inconsistent do…]]></summary>
 I use az a lot, and I often work across tenants that belong to different accounts. A single az sign-in can hold more than one account, but it has only one current subscription, and every terminal shares it. Run az account set in one terminal, and]]></summary>
         <author>
             <name>Jaliya's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Wearables Can Turn Your Body Into a Dashboard]]></title>
-        <id>6b0740e9d9c19e6e465e6cbf</id>
-        <link href="https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/"/>
-        <updated>2026-11-25T20:11:21.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f]]></summary>
-        <author>
-            <name>Shradha Puri</name>
         </author>
     </entry>
     <entry>
@@ -716,17 +752,6 @@ The post Building a Secure Semantic Kernel Database Connector in C# (Guide) appe
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Beyond 12 Columns: Designing Layouts With Personality]]></title>
-        <id>https://css-tricks.com/?p=397598</id>
-        <link href="https://css-tricks.com/beyond-12-columns/"/>
-        <updated>2026-11-12T16:06:55.000Z</updated>
-        <summary type="html"><![CDATA[Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.
-Beyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Clarke</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Automate EF Core Model Generation from Database: The Ultimate Guide]]></title>
         <id>https://codingsight.com/?p=28616</id>
         <link href="https://codingsight.com/automate-ef-core-model-generation-database/"/>
@@ -864,20 +889,6 @@ Desk…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dew Drop - November 6, 2026 (#4787)]]></title>
-        <id>https://alvinashcraft.com/2026/11/06/dew-drop-november-6-2026-4787/</id>
-        <link href="https://alvinashcraft.com/2026/11/06/dew-drop-november-6-2026-4787/"/>
-        <updated>2026-11-06T11:36:54.000Z</updated>
-        <summary type="html"><![CDATA[Top Links
-Help Shape the Future of .NET: Take the 2026 .NET Developer Survey (McKenna Barlow)
-Microsoft Foundry extension for Azure Developer CLI is generally available (John Miller)
-7 Signs of Technical Debt in Vibe Coding and How to Refactor (Manikanda Akash Munisamy)
-Bring Age…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
         <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
         <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
@@ -895,16 +906,6 @@ Bring Age…]]></summary>
         <summary type="html"><![CDATA[As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Eric Bailey)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Learnings from Upgrading My Blog]]></title>
-        <id>https://rehansaeed.com/ai-learnings-from-upgrading-my-blog/</id>
-        <link href="https://rehansaeed.com/ai-learnings-from-upgrading-my-blog/"/>
-        <updated>2026-11-04T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Six lessons from migrating my blog from Gridsome to Nuxt with GitHub Copilot, from strict linting and agent instructions to parallel experiments.]]></summary>
-        <author>
-            <name>Muhammad Rehan Saeed</name>
         </author>
     </entry>
 </feed>
