@@ -199,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4680,
+          "wordCount": 4693,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -244,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6057,
+          "wordCount": 6071,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -252,21 +252,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "author": "hello@smashingmagazine.com (Paul Boag)",
-          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
-          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": 3433,
-          "title": "A New Community For In-House UX People",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
         }
       ]
     },
@@ -301,7 +286,7 @@
           "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
           "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
           "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4496,
+          "wordCount": 4494,
           "title": "How to Localize a React App for German-Speaking Users with i18next",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
         },
@@ -311,7 +296,7 @@
           "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
           "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
           "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4942,
+          "wordCount": 4974,
           "title": "How to Deploy Genkit Apps on Cloudflare Workers",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
         },
@@ -321,7 +306,7 @@
           "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
           "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
           "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1644,
+          "wordCount": 1650,
           "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
           "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
         },
@@ -331,7 +316,7 @@
           "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
           "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
           "publishedOn": "2026-12-02T18:08:06.000Z",
-          "wordCount": 4901,
+          "wordCount": 4899,
           "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
         },
@@ -442,6 +427,16 @@
       "siteUrl": "https://dotnettips.com",
       "articles": [
         {
+          "id": "https://dotnettips.com/?p=19391",
+          "author": "David (dotNetDave) McCarter",
+          "description": "DotNetTips.Spargine’s MathExtensions provides numeric span operations for sums, averages, minimums, maximums, and one-pass MinMax results, while noting empty-input, overflow, and NaN behavior. It also offers arithmetic, percentage changes, prime testing, and rounding helpers. Results depend on input types and overloads, especially for integer division and rounding behavior.",
+          "link": "https://dotnettips.com/2026/12/06/boost-your-net-projects-with-spargine-mathextensions-for-numeric-spans-percentage-changes-and-rounding/",
+          "publishedOn": "2026-12-06T07:00:00.000Z",
+          "wordCount": 4592,
+          "title": "Boost Your .NET Projects with Spargine: MathExtensions for Numeric Spans, Percentage Changes, and Rounding",
+          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/Spargine-MathExtensions-for-.NET_.png?fit=1200%2C800&ssl=1"
+        },
+        {
           "id": "https://dotnettips.com/?p=19566",
           "author": "David (dotNetDave) McCarter",
           "description": "Spargine’s FileInfoExtensions provides reliable text-file handling with UTF-8 defaults. WriteAllTextAtomic and CreateTempFileThenMove stage content in a temporary file before replacing the destination, preventing incomplete files. ReadAllTextSafe returns practical fallback text when files are missing or inaccessible. Use explicit error handling when distinguishing missing files from permission failures is necessary.",
@@ -457,7 +452,7 @@
           "description": "TaskTracker is a component in the Spargine Dev Tool that enhances task management for noncritical background operations. It enables tracking, logging, and waiting for tasks to complete before application shutdown. The API supports dependency injection and offers various methods to register and monitor tasks, ensuring efficient handling of background processes and exceptions.",
           "link": "https://dotnettips.com/2026/11/29/managing-background-tasks-with-spargine-tasktracker/",
           "publishedOn": "2026-11-29T07:00:00.000Z",
-          "wordCount": 5704,
+          "wordCount": 5824,
           "title": "Managing Background Tasks with Spargine TaskTracker",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/ChatGPT-Image-Sep-30-2026-10_13_57-AM.png?fit=1200%2C800&ssl=1"
         },
@@ -467,7 +462,7 @@
           "description": "Counting rows may seem simple, but the data-access approach can affect both execution time and memory allocations. This benchmark compares Entity Framework Core, compiled EF Core queries, and direct ADO.NET with SQLite to reveal which approach handles frequently executed count operations most efficiently.",
           "link": "https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/",
           "publishedOn": "2026-11-22T07:00:00.000Z",
-          "wordCount": 3212,
+          "wordCount": 3205,
           "title": "Database Performance: Counting Rows with EF Core vs. ADO.NET",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-15-2026-01_09_25-PM.png?fit=1200%2C800&ssl=1"
         },
@@ -477,7 +472,7 @@
           "description": "Connection pooling significantly enhances database operation efficiency by reusing existing connections, reducing setup time. In SQLite benchmarks, pooling achieved up to an 11× speedup under heavy concurrency. While beneficial for applications with frequent connections, pooling should be enabled by default, with exceptions for specific cases requiring immediate connection release.",
           "link": "https://dotnettips.com/2026/11/15/database-performance-up-to-11x-faster-workloads-with-connection-pooling/",
           "publishedOn": "2026-11-15T07:00:00.000Z",
-          "wordCount": 3429,
+          "wordCount": 3856,
           "title": "Database Performance: Up to 11× Faster Workloads with Connection Pooling",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-13-2026-09_13_19-AM.png?fit=1200%2C800&ssl=1"
         },
@@ -487,7 +482,7 @@
           "description": "The article discusses the challenges faced by air travelers due to poorly integrated airline systems and software, resulting in anxiety and frustration. It emphasizes that technology exists to streamline travel experiences but is often neglected by airlines. The author calls for better user experience through improved systems, transparency, and leadership accountability to enhance passenger satisfaction.",
           "link": "https://dotnettips.com/2026/11/08/ux-chronicles-air-travel-could-be-great-if-airlines-cared-about-the-passenger-experience-part-2/",
           "publishedOn": "2026-11-08T07:00:00.000Z",
-          "wordCount": 8809,
+          "wordCount": 8808,
           "title": "UX Chronicles: Air Travel Could Be Great—If Airlines Cared About the Passenger Experience (Part 2)",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/ChatGPT-Image-Sep-5-2026-11_32_53-AM.png?fit=1200%2C800&ssl=1"
         }
@@ -843,7 +838,7 @@
           "description": "In this post, let's have a look at how I work with multiple Azure tenants, signed in with different accounts, at the same time using the Azure CLI.\n\nI use az a lot, and I often work across tenants that belong to different accounts. A single az sign-in can hold more than one account, but it has only one current subscription, and every terminal shares it. Run az account set in one terminal, and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/azure-cli-working-with-multiple-tenants.html",
           "publishedOn": "2026-11-26T18:37:22.231Z",
-          "wordCount": 5061,
+          "wordCount": null,
           "title": "Azure CLI: Working with Multiple Tenants Side by Side using AZURE_CONFIG_DIR",
           "imageUrl": null
         },
@@ -853,9 +848,9 @@
           "description": "In&nbsp;Microsoft Ignite 2026,&nbsp;there are a lot of new announcements for Azure Functions:&nbsp;What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026.One of them is the\n  Durable Task extension for Microsoft Agent Framework going GA.\n\n\n\n  Earlier I blogged about running agents on Azure Functions\n  (with Durable Functions,\n  with Durable Task Scheduler)\n  and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html",
           "publishedOn": "2026-11-22T05:06:00.000Z",
-          "wordCount": 5313,
+          "wordCount": null,
           "title": "Microsoft Agent Framework: Durable Workflows on Azure Functions with .NET",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7_uwqFlZ9xrPF6BJtto01U7XY1M1urjyVJF2_VUWJlPIfqMTdGMqmxS2qLPX0yRvSAvQDLNIAWkDsJUYq8u-gJ4EfpI_RA8odoaS_0S5mmRo8TN8Fr04TfEWfxkx0w_Z23oCXfzFO_m9v39yu2-IHhuCtUZ_9HJwFzX65Ngye3IfPPL4oVTXgFpvAIds/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html",
@@ -863,7 +858,7 @@
           "description": "In this post, let's have a look at the Azure DevOps Pipelines Preview REST API, and how we can use it to validate a YAML pipeline without actually running it.\nThe only way to know what a YAML pipeline really turns into is usually to queue it. The Preview API does a dry run instead: Azure DevOps compiles the YAML exactly as it would for a real run, and gives us back the final YAML. Nothing is",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html",
           "publishedOn": "2026-11-18T05:08:00.000Z",
-          "wordCount": 4592,
+          "wordCount": null,
           "title": "Azure DevOps: Dry Run a Pipeline with the Preview REST API",
           "imageUrl": null
         },
@@ -873,9 +868,9 @@
           "description": "In this post, let's have a look at dotnet-http-file, a small\n  .NET tool I put together that runs Visual Studio .http files\n  from the command line.\n\n\n\n  I use .http files a lot. They live next to the code, they are plain\n  text and they are easy to share. But they only run inside the IDE. I wanted to\n  run the same files from a terminal, from a script, on Windows, Linux or macOS,\n  without",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html",
           "publishedOn": "2026-11-15T08:08:33.891Z",
-          "wordCount": 4641,
+          "wordCount": null,
           "title": "Introducing dotnet-http-file: Run Visual Studio .http Files from the Command Line",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIVZp2ycFNp5ZpyxnHvFvsyEOwXPkTTj0Ak6V4U0P5oX1qHFI2mzK3gy8Nu-8t_mVF5LfLEYJ9T7cx2LsRyaE1jAQ44J3N_ORi3UfzHWiUKuV6atVNHAqXH31uR4JLJfMgbN88lDb_XJHSBsqzzgBmrl8vJ5O3OPDoaxyB1za6YKx0jsNzTISWYL5vVYE/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         }
       ]
     },
