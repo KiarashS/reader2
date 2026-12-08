@@ -12,12 +12,22 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398876",
+          "author": "Temani Afif",
+          "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/random-css-shapes/",
+          "publishedOn": "2026-12-07T15:08:32.000Z",
+          "wordCount": 3965,
+          "title": "Let’s Create random() CSS Shapes",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398723",
           "author": "Daniel Schwarz",
           "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-text-overflow-strings/",
           "publishedOn": "2026-12-04T14:58:11.000Z",
-          "wordCount": 2621,
+          "wordCount": 2660,
           "title": "Strings in text-overflow: A Win for Truncated Text!",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
         },
@@ -160,16 +170,6 @@
           "wordCount": 3723,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397800",
-          "author": "Geoff Graham",
-          "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-          "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2977,
-          "title": "10 Big Ol’ 2027 Black Friday Deals",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
         }
       ]
     },
@@ -199,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4693,
+          "wordCount": 4794,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -244,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6071,
+          "wordCount": 6069,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -261,6 +261,36 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b1738fad14f0ce59994ecc5",
+          "author": "Karan Pratap Singh",
+          "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+          "publishedOn": "2026-12-07T22:53:45.000Z",
+          "wordCount": 8054,
+          "title": "How to Build a Container Runtime in Go",
+          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"
+        },
+        {
+          "id": "6b16c8faf6b7d6fe39c7f860",
+          "author": "Daria Filozop",
+          "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+          "publishedOn": "2026-12-07T14:55:53.000Z",
+          "wordCount": 4143,
+          "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
+        },
+        {
+          "id": "6b16c80352129e28ee2b8462",
+          "author": "Furqan Ashraf",
+          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
+          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+          "publishedOn": "2026-12-07T14:51:47.000Z",
+          "wordCount": 6986,
+          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
+        },
+        {
           "id": "6b12e984073299abb7ab6515",
           "author": "Shubham Katara",
           "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
@@ -276,7 +306,7 @@
           "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
           "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
           "publishedOn": "2026-12-04T15:49:01.000Z",
-          "wordCount": 1640,
+          "wordCount": 1644,
           "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
           "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
         },
@@ -286,7 +316,7 @@
           "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
           "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
           "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4494,
+          "wordCount": 4496,
           "title": "How to Localize a React App for German-Speaking Users with i18next",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
         },
@@ -296,7 +326,7 @@
           "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
           "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
           "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4974,
+          "wordCount": 4942,
           "title": "How to Deploy Genkit Apps on Cloudflare Workers",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
         },
@@ -306,7 +336,7 @@
           "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
           "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
           "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1650,
+          "wordCount": 1642,
           "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
           "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
         },
@@ -329,36 +359,6 @@
           "wordCount": 3198,
           "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
-        },
-        {
-          "id": "6b0efd53f95e25e6b6366733",
-          "author": "Reetain Raina",
-          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
-          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-          "publishedOn": "2026-12-01T17:01:07.000Z",
-          "wordCount": 5403,
-          "title": "How Social Engineering Attacks work and How to Defend Against Them",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
-        },
-        {
-          "id": "6b0ef9214de318dc98dd0ba7",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
-          "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4635,
-          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
-        },
-        {
-          "id": "6b0eec38d8ddb3a3496c77d9",
-          "author": "Beau Carnes",
-          "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
-          "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
-          "publishedOn": "2026-12-01T15:48:08.000Z",
-          "wordCount": 1616,
-          "title": "Learn Cybersecurity for Back End Developers",
-          "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
         }
       ]
     },
@@ -432,7 +432,7 @@
           "description": "DotNetTips.Spargine’s MathExtensions provides numeric span operations for sums, averages, minimums, maximums, and one-pass MinMax results, while noting empty-input, overflow, and NaN behavior. It also offers arithmetic, percentage changes, prime testing, and rounding helpers. Results depend on input types and overloads, especially for integer division and rounding behavior.",
           "link": "https://dotnettips.com/2026/12/06/boost-your-net-projects-with-spargine-mathextensions-for-numeric-spans-percentage-changes-and-rounding/",
           "publishedOn": "2026-12-06T07:00:00.000Z",
-          "wordCount": 4592,
+          "wordCount": 4458,
           "title": "Boost Your .NET Projects with Spargine: MathExtensions for Numeric Spans, Percentage Changes, and Rounding",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/Spargine-MathExtensions-for-.NET_.png?fit=1200%2C800&ssl=1"
         },
@@ -442,7 +442,7 @@
           "description": "Spargine’s FileInfoExtensions provides reliable text-file handling with UTF-8 defaults. WriteAllTextAtomic and CreateTempFileThenMove stage content in a temporary file before replacing the destination, preventing incomplete files. ReadAllTextSafe returns practical fallback text when files are missing or inaccessible. Use explicit error handling when distinguishing missing files from permission failures is necessary.",
           "link": "https://dotnettips.com/2026/12/02/boost-your-net-projects-with-spargine-atomic-file-writes-and-fallback-reads/",
           "publishedOn": "2026-12-02T07:00:00.000Z",
-          "wordCount": 4067,
+          "wordCount": 4082,
           "title": "Boost Your .NET Projects with Spargine: Atomic File Writes and Fallback Reads",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/Atomic-file-writes-and-fallback-reads.png?fit=1200%2C800&ssl=1"
         },
@@ -452,7 +452,7 @@
           "description": "TaskTracker is a component in the Spargine Dev Tool that enhances task management for noncritical background operations. It enables tracking, logging, and waiting for tasks to complete before application shutdown. The API supports dependency injection and offers various methods to register and monitor tasks, ensuring efficient handling of background processes and exceptions.",
           "link": "https://dotnettips.com/2026/11/29/managing-background-tasks-with-spargine-tasktracker/",
           "publishedOn": "2026-11-29T07:00:00.000Z",
-          "wordCount": 5824,
+          "wordCount": 5704,
           "title": "Managing Background Tasks with Spargine TaskTracker",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/ChatGPT-Image-Sep-30-2026-10_13_57-AM.png?fit=1200%2C800&ssl=1"
         },
@@ -462,7 +462,7 @@
           "description": "Counting rows may seem simple, but the data-access approach can affect both execution time and memory allocations. This benchmark compares Entity Framework Core, compiled EF Core queries, and direct ADO.NET with SQLite to reveal which approach handles frequently executed count operations most efficiently.",
           "link": "https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/",
           "publishedOn": "2026-11-22T07:00:00.000Z",
-          "wordCount": 3205,
+          "wordCount": 3212,
           "title": "Database Performance: Counting Rows with EF Core vs. ADO.NET",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-15-2026-01_09_25-PM.png?fit=1200%2C800&ssl=1"
         },
@@ -472,7 +472,7 @@
           "description": "Connection pooling significantly enhances database operation efficiency by reusing existing connections, reducing setup time. In SQLite benchmarks, pooling achieved up to an 11× speedup under heavy concurrency. While beneficial for applications with frequent connections, pooling should be enabled by default, with exceptions for specific cases requiring immediate connection release.",
           "link": "https://dotnettips.com/2026/11/15/database-performance-up-to-11x-faster-workloads-with-connection-pooling/",
           "publishedOn": "2026-11-15T07:00:00.000Z",
-          "wordCount": 3856,
+          "wordCount": 3429,
           "title": "Database Performance: Up to 11× Faster Workloads with Connection Pooling",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-13-2026-09_13_19-AM.png?fit=1200%2C800&ssl=1"
         },
@@ -482,7 +482,7 @@
           "description": "The article discusses the challenges faced by air travelers due to poorly integrated airline systems and software, resulting in anxiety and frustration. It emphasizes that technology exists to streamline travel experiences but is often neglected by airlines. The author calls for better user experience through improved systems, transparency, and leadership accountability to enhance passenger satisfaction.",
           "link": "https://dotnettips.com/2026/11/08/ux-chronicles-air-travel-could-be-great-if-airlines-cared-about-the-passenger-experience-part-2/",
           "publishedOn": "2026-11-08T07:00:00.000Z",
-          "wordCount": 8808,
+          "wordCount": 8809,
           "title": "UX Chronicles: Air Travel Could Be Great—If Airlines Cared About the Passenger Experience (Part 2)",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/ChatGPT-Image-Sep-5-2026-11_32_53-AM.png?fit=1200%2C800&ssl=1"
         }
@@ -522,6 +522,16 @@
       "feedUrl": "https://www.alvinashcraft.com/feed/",
       "siteUrl": "https://alvinashcraft.com",
       "articles": [
+        {
+          "id": "https://alvinashcraft.com/2026/12/07/dew-drop-december-7-2026-4807/",
+          "author": "Alvin Ashcraft",
+          "description": "Top Links\nAnnouncing TypeScript 7.1 RC (Daniel Rosenwasser)\nThree Primitives for Building Agents in .NET (Steve Bilogan)\nTo a Friend Who Loves Coding Too Much to Use AI Agents (NDepend Team)\nCopilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wish…",
+          "link": "https://alvinashcraft.com/2026/12/07/dew-drop-december-7-2026-4807/",
+          "publishedOn": "2026-12-07T11:35:51.000Z",
+          "wordCount": 97,
+          "title": "Dew Drop - December 7, 2026 (#4807)",
+          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
+        },
         {
           "id": "https://alvinashcraft.com/2026/12/04/dew-drop-december-4-2026-4806/",
           "author": "Alvin Ashcraft",
@@ -711,16 +721,6 @@
           "wordCount": 97,
           "title": "Dew Drop - November 10, 2026 (#4789)",
           "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
-        },
-        {
-          "id": "https://alvinashcraft.com/2026/11/09/dew-drop-november-9-2026-4788/",
-          "author": "Alvin Ashcraft",
-          "description": "Top Links\nBuild AI-Powered PDF Workflows in .NET MAUI with Smart PDF Viewer (Sumathi Uthayakumar)\nBuilding the next generation of multimodal AI experiences with fal in Microsoft Foundry (Naomi Moneypenny)\nA new standard for vulnerability management in the AI era (Nuno Costa)\nDesk…",
-          "link": "https://alvinashcraft.com/2026/11/09/dew-drop-november-9-2026-4788/",
-          "publishedOn": "2026-11-09T11:50:27.000Z",
-          "wordCount": 97,
-          "title": "Dew Drop - November 9, 2026 (#4788)",
-          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
         }
       ]
     },
@@ -833,12 +833,22 @@
       "siteUrl": "https://jaliyaudagedara.blogspot.com/",
       "articles": [
         {
+          "id": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
+          "author": null,
+          "description": "In this post, let's have a look at how we can add an Azure App Service Hybrid Connection to a web app when the Azure Relay namespace that owns it lives in a different subscription.\n\nI had a web app in Subscription A that needed to reach an on-premises server. There was already a Hybrid Connection for that server, used by another web app. I was thinking I could use that, but the Azure Portal",
+          "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
+          "publishedOn": "2026-12-08T00:17:48.000Z",
+          "wordCount": 4858,
+          "title": "Azure App Service: Adding a Hybrid Connection from a Relay in Another Subscription",
+          "imageUrl": null
+        },
+        {
           "id": "https://jaliyaudagedara.blogspot.com/2026/11/azure-cli-working-with-multiple-tenants.html",
           "author": null,
           "description": "In this post, let's have a look at how I work with multiple Azure tenants, signed in with different accounts, at the same time using the Azure CLI.\n\nI use az a lot, and I often work across tenants that belong to different accounts. A single az sign-in can hold more than one account, but it has only one current subscription, and every terminal shares it. Run az account set in one terminal, and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/azure-cli-working-with-multiple-tenants.html",
           "publishedOn": "2026-11-26T18:37:22.231Z",
-          "wordCount": null,
+          "wordCount": 5066,
           "title": "Azure CLI: Working with Multiple Tenants Side by Side using AZURE_CONFIG_DIR",
           "imageUrl": null
         },
@@ -848,9 +858,9 @@
           "description": "In&nbsp;Microsoft Ignite 2026,&nbsp;there are a lot of new announcements for Azure Functions:&nbsp;What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026.One of them is the\n  Durable Task extension for Microsoft Agent Framework going GA.\n\n\n\n  Earlier I blogged about running agents on Azure Functions\n  (with Durable Functions,\n  with Durable Task Scheduler)\n  and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html",
           "publishedOn": "2026-11-22T05:06:00.000Z",
-          "wordCount": null,
+          "wordCount": 5316,
           "title": "Microsoft Agent Framework: Durable Workflows on Azure Functions with .NET",
-          "imageUrl": null
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7_uwqFlZ9xrPF6BJtto01U7XY1M1urjyVJF2_VUWJlPIfqMTdGMqmxS2qLPX0yRvSAvQDLNIAWkDsJUYq8u-gJ4EfpI_RA8odoaS_0S5mmRo8TN8Fr04TfEWfxkx0w_Z23oCXfzFO_m9v39yu2-IHhuCtUZ_9HJwFzX65Ngye3IfPPL4oVTXgFpvAIds/w1200-h630-p-k-no-nu/image.png"
         },
         {
           "id": "https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html",
@@ -858,7 +868,7 @@
           "description": "In this post, let's have a look at the Azure DevOps Pipelines Preview REST API, and how we can use it to validate a YAML pipeline without actually running it.\nThe only way to know what a YAML pipeline really turns into is usually to queue it. The Preview API does a dry run instead: Azure DevOps compiles the YAML exactly as it would for a real run, and gives us back the final YAML. Nothing is",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html",
           "publishedOn": "2026-11-18T05:08:00.000Z",
-          "wordCount": null,
+          "wordCount": 4595,
           "title": "Azure DevOps: Dry Run a Pipeline with the Preview REST API",
           "imageUrl": null
         },
@@ -868,9 +878,9 @@
           "description": "In this post, let's have a look at dotnet-http-file, a small\n  .NET tool I put together that runs Visual Studio .http files\n  from the command line.\n\n\n\n  I use .http files a lot. They live next to the code, they are plain\n  text and they are easy to share. But they only run inside the IDE. I wanted to\n  run the same files from a terminal, from a script, on Windows, Linux or macOS,\n  without",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html",
           "publishedOn": "2026-11-15T08:08:33.891Z",
-          "wordCount": null,
+          "wordCount": 4644,
           "title": "Introducing dotnet-http-file: Run Visual Studio .http Files from the Command Line",
-          "imageUrl": null
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIVZp2ycFNp5ZpyxnHvFvsyEOwXPkTTj0Ak6V4U0P5oX1qHFI2mzK3gy8Nu-8t_mVF5LfLEYJ9T7cx2LsRyaE1jAQ44J3N_ORi3UfzHWiUKuV6atVNHAqXH31uR4JLJfMgbN88lDb_XJHSBsqzzgBmrl8vJ5O3OPDoaxyB1za6YKx0jsNzTISWYL5vVYE/w1200-h630-p-k-no-nu/image.png"
         }
       ]
     },

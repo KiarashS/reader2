@@ -2,10 +2,77 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-07T07:35:01.440Z</updated>
+    <updated>2026-12-08T10:39:10.286Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Azure App Service: Adding a Hybrid Connection from a Relay in Another Subscription]]></title>
+        <id>https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html</id>
+        <link href="https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html"/>
+        <updated>2026-12-08T00:17:48.000Z</updated>
+        <summary type="html"><![CDATA[In this post, let's have a look at how we can add an Azure App Service Hybrid Connection to a web app when the Azure Relay namespace that owns it lives in a different subscription.
+
+I had a web app in Subscription A that needed to reach an on-premises server. There was already a Hybrid Connection for that server, used by another web app. I was thinking I could use that, but the Azure Portal]]></summary>
+        <author>
+            <name>Jaliya's Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Container Runtime in Go]]></title>
+        <id>6b1738fad14f0ce59994ecc5</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"/>
+        <updated>2026-12-07T22:53:45.000Z</updated>
+        <summary type="html"><![CDATA[When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di]]></summary>
+        <author>
+            <name>Karan Pratap Singh</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Let’s Create random() CSS Shapes]]></title>
+        <id>https://css-tricks.com/?p=398876</id>
+        <link href="https://css-tricks.com/random-css-shapes/"/>
+        <updated>2026-12-07T15:08:32.000Z</updated>
+        <summary type="html"><![CDATA[In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!
+Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Temani Afif</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS]]></title>
+        <id>6b16c8faf6b7d6fe39c7f860</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/"/>
+        <updated>2026-12-07T14:55:53.000Z</updated>
+        <summary type="html"><![CDATA[Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi]]></summary>
+        <author>
+            <name>Daria Filozop</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Changed in DMARC in 2026? How to Update Your Records for RFC 9989]]></title>
+        <id>6b16c80352129e28ee2b8462</id>
+        <link href="https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/"/>
+        <updated>2026-12-07T14:51:47.000Z</updated>
+        <summary type="html"><![CDATA[If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your]]></summary>
+        <author>
+            <name>Furqan Ashraf</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dew Drop - December 7, 2026 (#4807)]]></title>
+        <id>https://alvinashcraft.com/2026/12/07/dew-drop-december-7-2026-4807/</id>
+        <link href="https://alvinashcraft.com/2026/12/07/dew-drop-december-7-2026-4807/"/>
+        <updated>2026-12-07T11:35:51.000Z</updated>
+        <summary type="html"><![CDATA[Top Links
+Announcing TypeScript 7.1 RC (Daniel Rosenwasser)
+Three Primitives for Building Agents in .NET (Steve Bilogan)
+To a Friend Who Loves Coding Too Much to Use AI Agents (NDepend Team)
+Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wish…]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Boost Your .NET Projects with Spargine: MathExtensions for Numeric Spans, Percentage Changes, and Rounding]]></title>
         <id>https://dotnettips.com/?p=19391</id>
@@ -207,36 +274,6 @@ Scott & Mark Learn To… Sysinternals 30th Anniversary (Sc…]]></summary>
 alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Social Engineering Attacks work and How to Defend Against Them]]></title>
-        <id>6b0efd53f95e25e6b6366733</id>
-        <link href="https://www.freecodecamp.org/news/social-engineering-attacks-developers/"/>
-        <updated>2026-12-01T17:01:07.000Z</updated>
-        <summary type="html"><![CDATA[Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk]]></summary>
-        <author>
-            <name>Reetain Raina</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Standardize Healthcare Data Using OMOP CDM and PySpark]]></title>
-        <id>6b0ef9214de318dc98dd0ba7</id>
-        <link href="https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/"/>
-        <updated>2026-12-01T16:43:13.000Z</updated>
-        <summary type="html"><![CDATA[Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d]]></summary>
-        <author>
-            <name>Lakshmi Mahabaleshwara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn Cybersecurity for Back End Developers]]></title>
-        <id>6b0eec38d8ddb3a3496c77d9</id>
-        <link href="https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/"/>
-        <updated>2026-12-01T15:48:08.000Z</updated>
-        <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
-        <author>
-            <name>Beau Carnes</name>
         </author>
     </entry>
     <entry>
@@ -726,17 +763,6 @@ Maps with .NET MAU…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[10 Big Ol’ 2027 Black Friday Deals]]></title>
-        <id>https://css-tricks.com/?p=397800</id>
-        <link href="https://css-tricks.com/2027-front-end-black-friday-deals/"/>
-        <updated>2026-11-13T14:05:24.000Z</updated>
-        <summary type="html"><![CDATA[A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.
-10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Dew Drop - November 13, 2026 (#4792)]]></title>
         <id>https://alvinashcraft.com/2026/11/13/dew-drop-november-13-2026-4792/</id>
         <link href="https://alvinashcraft.com/2026/11/13/dew-drop-november-13-2026-4792/"/>
@@ -842,20 +868,6 @@ Microsoft Foundry with Adrian …]]></summary>
         <summary type="html"><![CDATA[<p><img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"></p>]]></summary>
         <author>
             <name>Peter Ritchie's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dew Drop - November 9, 2026 (#4788)]]></title>
-        <id>https://alvinashcraft.com/2026/11/09/dew-drop-november-9-2026-4788/</id>
-        <link href="https://alvinashcraft.com/2026/11/09/dew-drop-november-9-2026-4788/"/>
-        <updated>2026-11-09T11:50:27.000Z</updated>
-        <summary type="html"><![CDATA[Top Links
-Build AI-Powered PDF Workflows in .NET MAUI with Smart PDF Viewer (Sumathi Uthayakumar)
-Building the next generation of multimodal AI experiences with fal in Microsoft Foundry (Naomi Moneypenny)
-A new standard for vulnerability management in the AI era (Nuno Costa)
-Desk…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
         </author>
     </entry>
     <entry>
