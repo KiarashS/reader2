@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-10T14:03:41.409Z</updated>
+    <updated>2026-12-11T14:39:32.476Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Building Agentic Applications with MCP and .NET Is Available for Pre-Order]]></title>
+        <id>https://alvinashcraft.com/2026/12/11/building-agentic-applications-with-mcp-and-net-pre-order/</id>
+        <link href="https://alvinashcraft.com/2026/12/11/building-agentic-applications-with-mcp-and-net-pre-order/"/>
+        <updated>2026-12-11T12:54:00.000Z</updated>
+        <summary type="html"><![CDATA[I'm excited to share that my latest book, Building Agentic Applications with MCP and .NET, is now available for pre-order from Packt Publishing and Amazon!
+I'm a co-author on this book with Deepak Kamboj, and I want to give Deepak special credit. He did most of the heavy lifting …]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dew Drop - December 11, 2026 (#4811)]]></title>
+        <id>https://alvinashcraft.com/2026/12/11/dew-drop-december-11-2026-4811/</id>
+        <link href="https://alvinashcraft.com/2026/12/11/dew-drop-december-11-2026-4811/"/>
+        <updated>2026-12-11T11:30:48.000Z</updated>
+        <summary type="html"><![CDATA[Top Links
+VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one (Erich Gamma)
+Ship Agent Skills and a Spectre.Console Card in a NuGet Package (Khalid Abuhakmeh)
+ghcp-spend-tray: Native Windows tray app for monitoring GitHub Copilot AI-credit consumption, built…]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[::highlight()]]></title>
+        <id>https://css-tricks.com/?page_id=394722</id>
+        <link href="https://css-tricks.com/almanac/pseudo-selectors/h/highlight/"/>
+        <updated>2026-12-10T15:11:28.000Z</updated>
+        <summary type="html"><![CDATA[The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.
+::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Sunkanmi Fafowora</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dew Drop - December 10, 2026 (#4810)]]></title>
         <id>https://alvinashcraft.com/2026/12/10/dew-drop-december-10-2026-4810/</id>
@@ -656,18 +691,6 @@ WebMCP is a proposed web standard that l…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
-        <id>https://css-tricks.com/?p=397535</id>
-        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
-        <updated>2026-11-20T15:03:47.000Z</updated>
-        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
-The book draws …
-Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Dew Drop - November 20, 2026 (#4797)]]></title>
         <id>https://alvinashcraft.com/2026/11/20/dew-drop-november-20-2026-4797/</id>
         <link href="https://alvinashcraft.com/2026/11/20/dew-drop-november-20-2026-4797/"/>
@@ -803,20 +826,6 @@ Ov…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dew Drop - November 16, 2026 (#4793)]]></title>
-        <id>https://alvinashcraft.com/2026/11/16/dew-drop-november-16-2026-4793/</id>
-        <link href="https://alvinashcraft.com/2026/11/16/dew-drop-november-16-2026-4793/"/>
-        <updated>2026-11-16T12:00:35.000Z</updated>
-        <summary type="html"><![CDATA[Top Links
-Recovering from an accidental push to main in Visual Studio (Mark Downie)
-Uno Platform 7.0 and the Studio Agent Plugin (Steve Bilogan)
-Chrome DevTools for agents - Let your coding agents control and inspect a live Chrome browser (Chrome DevTools Team)
-Maps with .NET MAU…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Introducing dotnet-http-file: Run Visual Studio .http Files from the Command Line]]></title>
         <id>https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html</id>
         <link href="https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html"/>
@@ -843,20 +852,6 @@ Maps with .NET MAU…]]></summary>
         <summary type="html"><![CDATA[Connection pooling significantly enhances database operation efficiency by reusing existing connections, reducing setup time. In SQLite benchmarks, pooling achieved up to an 11× speedup under heavy concurrency. While beneficial for applications with frequent connections, pooling should be enabled by default, with exceptions for specific cases requiring immediate connection release.]]></summary>
         <author>
             <name>David (dotNetDave) McCarter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dew Drop - November 13, 2026 (#4792)]]></title>
-        <id>https://alvinashcraft.com/2026/11/13/dew-drop-november-13-2026-4792/</id>
-        <link href="https://alvinashcraft.com/2026/11/13/dew-drop-november-13-2026-4792/"/>
-        <updated>2026-11-13T11:41:16.000Z</updated>
-        <summary type="html"><![CDATA[Top Links
-Build better applications with Bold BI, a Visual Studio subscriber benefit from Syncfusion (James Rempt)
-Building great Windows apps with WinUI and agents | .NET Conf 2026 (Morten Nielsen & Niels Laute)
-25 Years of XBOX (Asha Sharma)
-A closer look at XAML Incremental Ho…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
         </author>
     </entry>
     <entry>
@@ -889,16 +884,6 @@ The post Automate EF Core Model Generation from Database: The Ultimate Guide app
         <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Victor Yocco)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UTCP vs MCP: what happens to agent auth without a server in the middle?]]></title>
-        <id>https://blog.maartenballiauw.be/posts/2026-11-10-utcp-auth-dcr-cimd-musings/</id>
-        <link href="https://blog.maartenballiauw.be/posts/2026-11-10-utcp-auth-dcr-cimd-musings/"/>
-        <updated>2026-11-10T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[What MCP authorization looks like when AI agents call APIs directly, and whether agent auth still needs DCR or CIMD.]]></summary>
-        <author>
-            <name>Maarten Balliauw {blog}</name>
         </author>
     </entry>
 </feed>
