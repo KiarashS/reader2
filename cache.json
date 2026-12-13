@@ -244,7 +244,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4712,
+          "wordCount": 4707,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -282,21 +282,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
-          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6087,
-          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
         }
       ]
     },
@@ -321,7 +306,7 @@
           "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
           "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
           "publishedOn": "2026-12-09T17:42:07.000Z",
-          "wordCount": 1600,
+          "wordCount": 1606,
           "title": "Build AI Agents from Scratch with JavaScript",
           "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
         },
@@ -331,7 +316,7 @@
           "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
           "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
           "publishedOn": "2026-12-08T19:09:42.000Z",
-          "wordCount": 4576,
+          "wordCount": 4577,
           "title": "How to Manage Context for Long-Running AI Agents",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png"
         },
@@ -351,7 +336,7 @@
           "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
           "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
           "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5817,
+          "wordCount": 5791,
           "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
         },
@@ -381,7 +366,7 @@
           "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
           "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
           "publishedOn": "2026-12-07T22:53:45.000Z",
-          "wordCount": 8062,
+          "wordCount": 8054,
           "title": "How to Build a Container Runtime in Go",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png"
         },
@@ -401,7 +386,7 @@
           "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
           "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
           "publishedOn": "2026-12-07T14:51:47.000Z",
-          "wordCount": 6986,
+          "wordCount": 6972,
           "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
         }
@@ -472,12 +457,22 @@
       "siteUrl": "https://dotnettips.com",
       "articles": [
         {
+          "id": "https://dotnettips.com/?p=19406",
+          "author": "David (dotNetDave) McCarter",
+          "description": "HttpResponseHeaderExtensions centralizes common HTTP response-header operations in DotNetTips.Spargine.Extensions. It supports adding and retrieving ULID request IDs, reading ETags and named headers, checking header presence, resolving enum values to HTTP names, and parsing Retry-After delays. These helpers simplify diagnostics, header handling, and informed retry policies.",
+          "link": "https://dotnettips.com/2026/12/13/boost-your-net-projects-with-spargine-http-response-headers-request-ids-and-retry-delays/",
+          "publishedOn": "2026-12-13T07:00:00.000Z",
+          "wordCount": 4314,
+          "title": "Boost Your .NET Projects with Spargine: HTTP Response Headers, Request IDs, and Retry Delays",
+          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/HTTP-response-headers-and-retry-delays.png?fit=1200%2C800&ssl=1"
+        },
+        {
           "id": "https://dotnettips.com/?p=19571",
           "author": "David (dotNetDave) McCarter",
           "description": "DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized approaches.",
           "link": "https://dotnettips.com/2026/12/09/boost-your-net-projects-with-spargine-linq-to-db-collection-writes-transactions-and-queries/",
           "publishedOn": "2026-12-09T07:00:00.000Z",
-          "wordCount": 4591,
+          "wordCount": 4606,
           "title": "Boost Your .NET Projects with Spargine: LINQ to DB Collection Writes, Transactions, and Queries",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/LINQ-collection-writes-transactions-and-queries.png?fit=1200%2C800&ssl=1"
         },
@@ -965,28 +960,7 @@
       "title": ".NET Archives - {coding}Sight",
       "feedUrl": "https://codingsight.com/category/net/feed/",
       "siteUrl": "https://codingsight.com/category/net/",
-      "articles": [
-        {
-          "id": "https://codingsight.com/?p=28700",
-          "author": "codingsight",
-          "description": "Building enterprise AI agents with Microsoft Semantic Kernel in .NET 8 or .NET 9 demands deterministic data plumbing. When an autonomous agent queries corporate databases, relying on raw Text-to-SQL generation exposes production infrastructure to second-order prompt injection, unconstrained cartesian joins, and runtime syntax failures. Simultaneously, traditional database drivers pull in hundreds of megabytes of unmanaged …\nThe post Building a Secure Semantic Kernel Database Connector in C# (Guide) appeared first on {coding}Sight.",
-          "link": "https://codingsight.com/semantic-kernel-database-connector-csharp/",
-          "publishedOn": "2026-11-12T16:08:00.000Z",
-          "wordCount": 6388,
-          "title": "Building a Secure Semantic Kernel Database Connector in C# (Guide)",
-          "imageUrl": "https://codingsight.com/wp-content/uploads/2026/11/semantic-kernel-database-connector-csharp.png"
-        },
-        {
-          "id": "https://codingsight.com/?p=28616",
-          "author": "codingsight",
-          "description": "Scaffolding models from legacy enterprise databases with hundreds of tables breaks standard command-line workflows. Engineers waste hours tweaking connection strings and running repetitive CLI commands, only to watch custom entity configurations get completely overwritten during the next schema refresh. TL;DR Native command-line tooling overwrites custom entity configurations every time a database schema updates. Devart’s Entity …\nThe post Automate EF Core Model Generation from Database: The Ultimate Guide appeared first on {coding}Sight.",
-          "link": "https://codingsight.com/automate-ef-core-model-generation-database/",
-          "publishedOn": "2026-11-12T16:06:50.000Z",
-          "wordCount": 6019,
-          "title": "Automate EF Core Model Generation from Database: The Ultimate Guide",
-          "imageUrl": "https://codingsight.com/wp-content/uploads/2026/11/automate-ef-core-model-generation-database.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "DOT NET STORIES",
