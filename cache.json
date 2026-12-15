@@ -12,6 +12,26 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?page_id=399644",
+          "author": "Daniel Schwarz",
+          "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+          "publishedOn": "2026-12-15T14:50:05.000Z",
+          "wordCount": 2967,
+          "title": "frame-sizing",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398198",
+          "author": "Geoff Graham",
+          "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\nClarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-random-cache/",
+          "publishedOn": "2026-12-14T14:48:55.000Z",
+          "wordCount": 4077,
+          "title": "Clarifying random() Cache",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=398648",
           "author": "Declan Chidlow",
           "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -117,7 +137,7 @@
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
           "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2554,
+          "wordCount": 2603,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         },
@@ -150,26 +170,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
-        },
-        {
-          "id": "https://css-tricks.com/?post_type=newsletters&p=398637",
-          "author": "Geoff Graham",
-          "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/newsletter/whats-important-22/",
-          "publishedOn": "2026-11-23T19:33:31.000Z",
-          "wordCount": 2648,
-          "title": "What’s !important Newsletter #22",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396490",
-          "author": "Steve Frenzel",
-          "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-frontend-fallbacks/",
-          "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3446,
-          "title": "Using Fallbacks for a Robust Front-End",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
         }
       ]
     },
@@ -178,6 +178,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedOn": "2026-12-15T10:00:00.000Z",
+          "wordCount": 4698,
+          "title": "Debugging Mobile Applications On Real Devices",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "author": "hello@smashingmagazine.com (Soumyo Chaki)",
@@ -244,7 +259,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4701,
+          "wordCount": 4710,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -291,6 +306,26 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b208df72dc25ad043ca9864",
+          "author": "Samuel Emediong Thomas",
+          "description": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
+          "link": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
+          "publishedOn": "2026-12-15T00:46:47.000Z",
+          "wordCount": 4951,
+          "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/0c4830c8-138c-406b-acb6-008023fe791a.png"
+        },
+        {
+          "id": "6b20365f149b2e02bf9175e2",
+          "author": "Syed Zubeen",
+          "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+          "publishedOn": "2026-12-14T18:33:02.000Z",
+          "wordCount": 6144,
+          "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
+        },
+        {
           "id": "6b1c2d8c4c030a962e79ea46",
           "author": "ishaan gupta",
           "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
@@ -336,7 +371,7 @@
           "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
           "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
           "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5817,
+          "wordCount": 5791,
           "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
         },
@@ -346,7 +381,7 @@
           "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
           "publishedOn": "2026-12-08T19:01:44.000Z",
-          "wordCount": 7263,
+          "wordCount": 7267,
           "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
         },
@@ -369,26 +404,6 @@
           "wordCount": 8054,
           "title": "How to Build a Container Runtime in Go",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png"
-        },
-        {
-          "id": "6b16c8faf6b7d6fe39c7f860",
-          "author": "Daria Filozop",
-          "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
-          "publishedOn": "2026-12-07T14:55:53.000Z",
-          "wordCount": 4143,
-          "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
-        },
-        {
-          "id": "6b16c80352129e28ee2b8462",
-          "author": "Furqan Ashraf",
-          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
-          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
-          "publishedOn": "2026-12-07T14:51:47.000Z",
-          "wordCount": 6972,
-          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
         }
       ]
     },
@@ -462,7 +477,7 @@
           "description": "HttpResponseHeaderExtensions centralizes common HTTP response-header operations in DotNetTips.Spargine.Extensions. It supports adding and retrieving ULID request IDs, reading ETags and named headers, checking header presence, resolving enum values to HTTP names, and parsing Retry-After delays. These helpers simplify diagnostics, header handling, and informed retry policies.",
           "link": "https://dotnettips.com/2026/12/13/boost-your-net-projects-with-spargine-http-response-headers-request-ids-and-retry-delays/",
           "publishedOn": "2026-12-13T07:00:00.000Z",
-          "wordCount": 4314,
+          "wordCount": 4448,
           "title": "Boost Your .NET Projects with Spargine: HTTP Response Headers, Request IDs, and Retry Delays",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/HTTP-response-headers-and-retry-delays.png?fit=1200%2C800&ssl=1"
         },
@@ -472,7 +487,7 @@
           "description": "DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized approaches.",
           "link": "https://dotnettips.com/2026/12/09/boost-your-net-projects-with-spargine-linq-to-db-collection-writes-transactions-and-queries/",
           "publishedOn": "2026-12-09T07:00:00.000Z",
-          "wordCount": 4740,
+          "wordCount": 4575,
           "title": "Boost Your .NET Projects with Spargine: LINQ to DB Collection Writes, Transactions, and Queries",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/LINQ-collection-writes-transactions-and-queries.png?fit=1200%2C800&ssl=1"
         },
@@ -482,7 +497,7 @@
           "description": "DotNetTips.Spargine’s MathExtensions provides numeric span operations for sums, averages, minimums, maximums, and one-pass MinMax results, while noting empty-input, overflow, and NaN behavior. It also offers arithmetic, percentage changes, prime testing, and rounding helpers. Results depend on input types and overloads, especially for integer division and rounding behavior.",
           "link": "https://dotnettips.com/2026/12/06/boost-your-net-projects-with-spargine-mathextensions-for-numeric-spans-percentage-changes-and-rounding/",
           "publishedOn": "2026-12-06T07:00:00.000Z",
-          "wordCount": 4505,
+          "wordCount": 4489,
           "title": "Boost Your .NET Projects with Spargine: MathExtensions for Numeric Spans, Percentage Changes, and Rounding",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/Spargine-MathExtensions-for-.NET_.png?fit=1200%2C800&ssl=1"
         },
@@ -512,19 +527,9 @@
           "description": "Counting rows may seem simple, but the data-access approach can affect both execution time and memory allocations. This benchmark compares Entity Framework Core, compiled EF Core queries, and direct ADO.NET with SQLite to reveal which approach handles frequently executed count operations most efficiently.",
           "link": "https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/",
           "publishedOn": "2026-11-22T07:00:00.000Z",
-          "wordCount": 3234,
+          "wordCount": 3228,
           "title": "Database Performance: Counting Rows with EF Core vs. ADO.NET",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-15-2026-01_09_25-PM.png?fit=1200%2C800&ssl=1"
-        },
-        {
-          "id": "https://dotnettips.com/?p=19075",
-          "author": "David (dotNetDave) McCarter",
-          "description": "Connection pooling significantly enhances database operation efficiency by reusing existing connections, reducing setup time. In SQLite benchmarks, pooling achieved up to an 11× speedup under heavy concurrency. While beneficial for applications with frequent connections, pooling should be enabled by default, with exceptions for specific cases requiring immediate connection release.",
-          "link": "https://dotnettips.com/2026/11/15/database-performance-up-to-11x-faster-workloads-with-connection-pooling/",
-          "publishedOn": "2026-11-15T07:00:00.000Z",
-          "wordCount": 3451,
-          "title": "Database Performance: Up to 11× Faster Workloads with Connection Pooling",
-          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-13-2026-09_13_19-AM.png?fit=1200%2C800&ssl=1"
         }
       ]
     },
@@ -562,6 +567,16 @@
       "feedUrl": "https://www.alvinashcraft.com/feed/",
       "siteUrl": "https://alvinashcraft.com",
       "articles": [
+        {
+          "id": "https://alvinashcraft.com/2026/12/15/dew-drop-december-15-2026-4813/",
+          "author": "Alvin Ashcraft",
+          "description": "Top Links\nUno Platform Studio 3.4: Collaborate and Verify with Confidence (Matt Mattei)\nPlugin for Microsoft Foundry is now generally available in the GitHub Copilot app (Leo Yao)\nBuild an MCP Server in C# with Tools and Resources (Manikanda Akash Munisamy)\nMore control for devel…",
+          "link": "https://alvinashcraft.com/2026/12/15/dew-drop-december-15-2026-4813/",
+          "publishedOn": "2026-12-15T11:34:57.000Z",
+          "wordCount": 97,
+          "title": "Dew Drop - December 15, 2026 (#4813)",
+          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
+        },
         {
           "id": "https://alvinashcraft.com/2026/12/14/dew-drop-december-14-2026-4812/",
           "author": "Alvin Ashcraft",
@@ -750,16 +765,6 @@
           "publishedOn": "2026-11-19T11:39:26.000Z",
           "wordCount": 97,
           "title": "Dew Drop - November 19, 2026 (#4796)",
-          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
-        },
-        {
-          "id": "https://alvinashcraft.com/2026/11/18/dew-drop-november-18-2026-4795/",
-          "author": "Alvin Ashcraft",
-          "description": "Top Links\nAspire 17 is ready for primetime (Maddy Montaquila)\nGPT-6.2 Astra and GPT-6.2 Sol now generally available in Microsoft Foundry (Naomi Moneypenny)\nIntroducing staged publishing on NuGet.org (Jon Douglas & James Parsons)\nMicrosoft Ignite 2026: Building Windows for the nex…",
-          "link": "https://alvinashcraft.com/2026/11/18/dew-drop-november-18-2026-4795/",
-          "publishedOn": "2026-11-18T11:34:42.000Z",
-          "wordCount": 97,
-          "title": "Dew Drop - November 18, 2026 (#4795)",
           "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
         }
       ]
