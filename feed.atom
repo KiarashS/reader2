@@ -2,10 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-15T19:15:42.644Z</updated>
+    <updated>2026-12-16T11:34:08.315Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Azure Logic Apps (Consumption): File System Trigger using On-Premises Data Gateway]]></title>
+        <id>https://jaliyaudagedara.blogspot.com/2026/12/azure-logic-apps-consumption-file.html</id>
+        <link href="https://jaliyaudagedara.blogspot.com/2026/12/azure-logic-apps-consumption-file.html"/>
+        <updated>2026-12-15T22:54:18.000Z</updated>
+        <summary type="html"><![CDATA[In this post, let's see how we can trigger an
+  Azure Logic App (Consumption) workflow when a file is added to a folder
+  on an on-premises machine, using the On-Premises Data Gateway and the
+  File System connector.
+
+
+
+  A Consumption workflow runs in multi-tenant Azure, so it can't see a folder on
+  a machine inside your network. The On-Premises Data Gateway is a
+  Windows service you]]></summary>
+        <author>
+            <name>Jaliya's Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained]]></title>
+        <id>6b21921bbf48f6d0600fc926</id>
+        <link href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"/>
+        <updated>2026-12-15T19:16:43.000Z</updated>
+        <summary type="html"><![CDATA[Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending]]></summary>
+        <author>
+            <name>Rohit Lakhotia</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[frame-sizing]]></title>
         <id>https://css-tricks.com/?page_id=399644</id>
@@ -336,16 +365,6 @@ I had a web app in Subscription A that needed to reach an on-premises server. Th
         <summary type="html"><![CDATA[<p><img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"></p>]]></summary>
         <author>
             <name>Peter Ritchie's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Container Runtime in Go]]></title>
-        <id>6b1738fad14f0ce59994ecc5</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"/>
-        <updated>2026-12-07T22:53:45.000Z</updated>
-        <summary type="html"><![CDATA[When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di]]></summary>
-        <author>
-            <name>Karan Pratap Singh</name>
         </author>
     </entry>
     <entry>
@@ -850,25 +869,6 @@ The only way to know what a YAML pipeline really turns into is usually to queue 
         <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Andrew Chung)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing dotnet-http-file: Run Visual Studio .http Files from the Command Line]]></title>
-        <id>https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html</id>
-        <link href="https://jaliyaudagedara.blogspot.com/2026/11/introducing-dotnet-http-file-run-visual.html"/>
-        <updated>2026-11-15T08:08:33.891Z</updated>
-        <summary type="html"><![CDATA[In this post, let's have a look at dotnet-http-file, a small
-  .NET tool I put together that runs Visual Studio .http files
-  from the command line.
-
-
-
-  I use .http files a lot. They live next to the code, they are plain
-  text and they are easy to share. But they only run inside the IDE. I wanted to
-  run the same files from a terminal, from a script, on Windows, Linux or macOS,
-  without]]></summary>
-        <author>
-            <name>Jaliya's Blog</name>
         </author>
     </entry>
 </feed>
