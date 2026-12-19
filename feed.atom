@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-18T04:54:25.261Z</updated>
+    <updated>2026-12-19T04:46:31.444Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js]]></title>
+        <id>6b25ab816a5fc754e8bf3202</id>
+        <link href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"/>
+        <updated>2026-12-18T21:54:09.000Z</updated>
+        <summary type="html"><![CDATA[Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da]]></summary>
+        <author>
+            <name>Abanoub Kerols</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core]]></title>
+        <id>6b25ab0e6d80efd9e74a9c8d</id>
+        <link href="https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/"/>
+        <updated>2026-12-18T21:52:14.000Z</updated>
+        <summary type="html"><![CDATA[In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain]]></summary>
+        <author>
+            <name>Gopinath Karunanithi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dew Drop - December 18, 2026 (#4816)]]></title>
+        <id>https://alvinashcraft.com/2026/12/18/dew-drop-december-18-2026-4816/</id>
+        <link href="https://alvinashcraft.com/2026/12/18/dew-drop-december-18-2026-4816/"/>
+        <updated>2026-12-18T11:50:01.000Z</updated>
+        <summary type="html"><![CDATA[Top Links
+Technical analysis of the November 2026 security incident (1Password)
+My end-of-year book list (Bill Gates)
+Announcing TypeScript 7.1 (Daniel Rosenwasser)
+GitHub Copilot in the cloud: sandboxes, computer use, session continuity (James Montemagno)
+Recalculating How We Us…]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Handle Errors and Retries in n8n Workflows]]></title>
         <id>6b248ccd6d7e2be42de2b9ab</id>
@@ -356,26 +391,6 @@ Upgrade your declarative workflows for safer, …]]></summary>
         <summary type="html"><![CDATA[DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized approaches.]]></summary>
         <author>
             <name>David (dotNetDave) McCarter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Manage Context for Long-Running AI Agents]]></title>
-        <id>6b1855f7be1b12ad83f67867</id>
-        <link href="https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/"/>
-        <updated>2026-12-08T19:09:42.000Z</updated>
-        <summary type="html"><![CDATA[If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi]]></summary>
-        <author>
-            <name>Dami Oshun</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies]]></title>
-        <id>6b1855a920b23b157a1df3bf</id>
-        <link href="https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/"/>
-        <updated>2026-12-08T19:08:25.000Z</updated>
-        <summary type="html"><![CDATA[Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann]]></summary>
-        <author>
-            <name>Gidudu Nicholas</name>
         </author>
     </entry>
     <entry>
@@ -783,17 +798,6 @@ How I automated my podcast workflow with GitHub Copilot, VS Code, and Blazor…]
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[WebMCP Comes to The Morning Dew and Dew Submitter]]></title>
-        <id>https://alvinashcraft.com/2026/11/22/webmcp-on-the-morning-dew-and-dew-submitter/</id>
-        <link href="https://alvinashcraft.com/2026/11/22/webmcp-on-the-morning-dew-and-dew-submitter/"/>
-        <updated>2026-11-22T16:43:00.000Z</updated>
-        <summary type="html"><![CDATA[I've added experimental WebMCP support to both The Morning Dew and Dew Submitter. If you use a compatible AI assistant in your browser, these tools can help you find posts and links on my site or prepare a suggestion for a future Dew Drop.
-WebMCP is a proposed web standard that l…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Database Performance: Counting Rows with EF Core vs. ADO.NET]]></title>
         <id>https://dotnettips.com/?p=19080</id>
         <link href="https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/"/>
@@ -819,67 +823,6 @@ WebMCP is a proposed web standard that l…]]></summary>
   and]]></summary>
         <author>
             <name>Jaliya's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Call for Papers meaning: what happens after you submit]]></title>
-        <id>https://blog.maartenballiauw.be/posts/2019-08-27-what-happens-after-submitting-call-for-papers/</id>
-        <link href="https://blog.maartenballiauw.be/posts/2019-08-27-what-happens-after-submitting-call-for-papers/"/>
-        <updated>2026-11-18T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A call for papers (CFP) invites speakers to submit talks to a conference. Here is what happens after you submit, from committee to acceptance or rejection.]]></summary>
-        <author>
-            <name>Maarten Balliauw {blog}</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[System.Text.Json polymorphic deserialization in .NET]]></title>
-        <id>https://blog.maartenballiauw.be/posts/2020-01-29-deserializing-json-into-polymorphic-classes-with-systemtextjson/</id>
-        <link href="https://blog.maartenballiauw.be/posts/2020-01-29-deserializing-json-into-polymorphic-classes-with-systemtextjson/"/>
-        <updated>2026-11-18T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Deserialize JSON into derived or abstract types: $type discriminators, [JsonPolymorphic] in .NET 7+, and a custom JsonConverter for legacy payloads.]]></summary>
-        <author>
-            <name>Maarten Balliauw {blog}</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Discriminated unions in C# before C# 15: the workarounds]]></title>
-        <id>https://blog.maartenballiauw.be/posts/2023-09-18-discriminated-unions-in-csharp/</id>
-        <link href="https://blog.maartenballiauw.be/posts/2023-09-18-discriminated-unions-in-csharp/"/>
-        <updated>2026-11-18T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Before C# 15, C# had no discriminated unions. How ASP.NET Core Results fakes one with implicit operators, and when to use OneOf or F# instead.]]></summary>
-        <author>
-            <name>Maarten Balliauw {blog}</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Duende IdentityServer: what it is and when you need it]]></title>
-        <id>https://blog.maartenballiauw.be/posts/2026-06-11-what-is-identityserver-and-when-do-you-need-it/</id>
-        <link href="https://blog.maartenballiauw.be/posts/2026-06-11-what-is-identityserver-and-when-do-you-need-it/"/>
-        <updated>2026-11-18T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Duende IdentityServer is an OAuth 2.0 and OpenID Connect SDK for ASP.NET Core. What it does, how it differs from ASP.NET Core Identity, and when to skip it.]]></summary>
-        <author>
-            <name>Maarten Balliauw {blog}</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Azure DevOps: Dry Run a Pipeline with the Preview REST API]]></title>
-        <id>https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html</id>
-        <link href="https://jaliyaudagedara.blogspot.com/2026/11/azure-devops-dry-run-pipeline-with.html"/>
-        <updated>2026-11-18T05:08:00.000Z</updated>
-        <summary type="html"><![CDATA[In this post, let's have a look at the Azure DevOps Pipelines Preview REST API, and how we can use it to validate a YAML pipeline without actually running it.
-The only way to know what a YAML pipeline really turns into is usually to queue it. The Preview API does a dry run instead: Azure DevOps compiles the YAML exactly as it would for a real run, and gives us back the final YAML. Nothing is]]></summary>
-        <author>
-            <name>Jaliya's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Things That Caught My Attention Last Week - November 16]]></title>
-        <id>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-16-2026</id>
-        <link href="http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-16-2026"/>
-        <updated>2026-11-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p><img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"></p>]]></summary>
-        <author>
-            <name>Peter Ritchie's Blog</name>
         </author>
     </entry>
 </feed>
