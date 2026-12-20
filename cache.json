@@ -179,7 +179,7 @@
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4585,
+          "wordCount": 4591,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -209,7 +209,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8500,
+          "wordCount": 8509,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -793,7 +793,7 @@
           "description": "In this post, let's have a look at how we can add an Azure App Service Hybrid Connection to a web app when the Azure Relay namespace that owns it lives in a different subscription.\n\nI had a web app in Subscription A that needed to reach an on-premises server. There was already a Hybrid Connection for that server, used by another web app. I was thinking I could use that, but the Azure Portal",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
           "publishedOn": "2026-12-08T00:17:48.000Z",
-          "wordCount": 4834,
+          "wordCount": null,
           "title": "Azure App Service: Adding a Hybrid Connection from a Relay in Another Subscription",
           "imageUrl": null
         },
@@ -803,7 +803,7 @@
           "description": "In this post, let's have a look at how I work with multiple Azure tenants, signed in with different accounts, at the same time using the Azure CLI.\n\nI use az a lot, and I often work across tenants that belong to different accounts. A single az sign-in can hold more than one account, but it has only one current subscription, and every terminal shares it. Run az account set in one terminal, and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/azure-cli-working-with-multiple-tenants.html",
           "publishedOn": "2026-11-26T18:37:22.231Z",
-          "wordCount": 5051,
+          "wordCount": null,
           "title": "Azure CLI: Working with Multiple Tenants Side by Side using AZURE_CONFIG_DIR",
           "imageUrl": null
         },
@@ -813,9 +813,9 @@
           "description": "In&nbsp;Microsoft Ignite 2026,&nbsp;there are a lot of new announcements for Azure Functions:&nbsp;What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026.One of them is the\n  Durable Task extension for Microsoft Agent Framework going GA.\n\n\n\n  Earlier I blogged about running agents on Azure Functions\n  (with Durable Functions,\n  with Durable Task Scheduler)\n  and",
           "link": "https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html",
           "publishedOn": "2026-11-22T05:06:00.000Z",
-          "wordCount": 5301,
+          "wordCount": null,
           "title": "Microsoft Agent Framework: Durable Workflows on Azure Functions with .NET",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7_uwqFlZ9xrPF6BJtto01U7XY1M1urjyVJF2_VUWJlPIfqMTdGMqmxS2qLPX0yRvSAvQDLNIAWkDsJUYq8u-gJ4EfpI_RA8odoaS_0S5mmRo8TN8Fr04TfEWfxkx0w_Z23oCXfzFO_m9v39yu2-IHhuCtUZ_9HJwFzX65Ngye3IfPPL4oVTXgFpvAIds/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         }
       ]
     },
@@ -829,7 +829,28 @@
       "title": "Michał Jankowski",
       "feedUrl": "https://www.jankowskimichal.pl/en/feed/",
       "siteUrl": "https://www.jankowskimichal.pl/en/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://www.jankowskimichal.pl/?p=4440",
+          "author": "Michał Jankowski",
+          "description": "One engineering team went from 4 to 28 pull requests a day. Over the same period, the share of those pull requests that anyone reviewed fell from 100% to 2%. The volume of agent-written code had simply outrun the review process. That is the shape of 2026 in enterprise AI. Agents stopped being demos and  [...]\nArtykuł The year agents got the keys: what 2026 signals mean for EMEA enterprises pochodzi z serwisu Michał Jankowski.",
+          "link": "https://www.jankowskimichal.pl/en/2026/12/the-year-agents-got-the-keys-what-2026-signals-mean-for-emea-enterprises/",
+          "publishedOn": "2026-12-19T06:22:15.000Z",
+          "wordCount": 3857,
+          "title": "The year agents got the keys: what 2026 signals mean for EMEA enterprises",
+          "imageUrl": "https://www.jankowskimichal.pl/wp-content/uploads/2026/12/Agenci-AI-w-centrum-dowodzenia.png"
+        },
+        {
+          "id": "https://www.jankowskimichal.pl/?p=4443",
+          "author": "Michał Jankowski",
+          "description": "The most useful agentic AI stories are no longer about which model is smartest. They are about what happens after you deploy one. Spend multiplies, skills pile up without owners, agents start deciding what merges, and agent SDKs end up sitting right next to your cloud credentials. The organizations pulling ahead treat agents as production  [...]\nArtykuł Agentic Engineering Is Now an Operating Model Problem: Cost, Control and Proof pochodzi z serwisu Michał Jankowski.",
+          "link": "https://www.jankowskimichal.pl/en/2026/12/agentic-engineering-is-now-an-operating-model-problem-cost-control-and-proof/",
+          "publishedOn": "2026-12-11T07:22:02.000Z",
+          "wordCount": 3898,
+          "title": "Agentic Engineering Is Now an Operating Model Problem: Cost, Control and Proof",
+          "imageUrl": "https://www.jankowskimichal.pl/wp-content/uploads/2026/12/Koszt-kontrola-i-dowod-dzialania.png"
+        }
+      ]
     },
     {
       "title": "Allen Conway",
