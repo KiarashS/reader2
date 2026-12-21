@@ -179,7 +179,7 @@
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4591,
+          "wordCount": 4588,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -209,7 +209,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8509,
+          "wordCount": 8497,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -269,7 +269,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4707,
+          "wordCount": 4703,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -285,6 +285,16 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b2891c51d2570aa85636085",
+          "author": "Justice Nwogu",
+          "description": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a",
+          "link": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
+          "publishedOn": "2026-12-21T02:41:09.000Z",
+          "wordCount": 9385,
+          "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/ff63103a-a499-42b2-9a2c-9454ea1a4d38.png"
+        },
         {
           "id": "6b25ab816a5fc754e8bf3202",
           "author": "Abanoub Kerols",
@@ -374,16 +384,6 @@
           "wordCount": 7811,
           "title": "Weight Space Programming Explained",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3837a159-94aa-4a72-9d15-7536a3a5a82b.png"
-        },
-        {
-          "id": "6b1992efc43d132532901243",
-          "author": "Beau Carnes",
-          "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
-          "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
-          "publishedOn": "2026-12-09T17:42:07.000Z",
-          "wordCount": 1612,
-          "title": "Build AI Agents from Scratch with JavaScript",
-          "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
         }
       ]
     },
@@ -452,12 +452,22 @@
       "siteUrl": "https://dotnettips.com",
       "articles": [
         {
+          "id": "https://dotnettips.com/?p=19448",
+          "author": "David (dotNetDave) McCarter",
+          "description": "While reviewing code-analysis suggestions in my open-source Spargine libraries, I ran into an unexpected conflict. One analyzer recommended changing a string comparison to string.Compare(). After I applied the change, another analyzer recommended string.Equals(). Here is how I tracked down the conflicting guidance and evaluated the performance of the alternatives. The code checked whether an event … Continue reading Code Analysis: Comparing Strings When Code Analyzers Disagree →",
+          "link": "https://dotnettips.com/2026/12/20/code-analysis-comparing-strings-when-code-analyzers-disagree/",
+          "publishedOn": "2026-12-20T07:00:00.000Z",
+          "wordCount": 4743,
+          "title": "Code Analysis: Comparing Strings When Code Analyzers Disagree",
+          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/When-String-Analyzers-Disagree.png?fit=1200%2C800&ssl=1"
+        },
+        {
           "id": "https://dotnettips.com/?p=19406",
           "author": "David (dotNetDave) McCarter",
           "description": "HttpResponseHeaderExtensions centralizes common HTTP response-header operations in DotNetTips.Spargine.Extensions. It supports adding and retrieving ULID request IDs, reading ETags and named headers, checking header presence, resolving enum values to HTTP names, and parsing Retry-After delays. These helpers simplify diagnostics, header handling, and informed retry policies.",
           "link": "https://dotnettips.com/2026/12/13/boost-your-net-projects-with-spargine-http-response-headers-request-ids-and-retry-delays/",
           "publishedOn": "2026-12-13T07:00:00.000Z",
-          "wordCount": 4295,
+          "wordCount": 4438,
           "title": "Boost Your .NET Projects with Spargine: HTTP Response Headers, Request IDs, and Retry Delays",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/HTTP-response-headers-and-retry-delays.png?fit=1200%2C800&ssl=1"
         },
@@ -467,7 +477,7 @@
           "description": "DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized approaches.",
           "link": "https://dotnettips.com/2026/12/09/boost-your-net-projects-with-spargine-linq-to-db-collection-writes-transactions-and-queries/",
           "publishedOn": "2026-12-09T07:00:00.000Z",
-          "wordCount": 4587,
+          "wordCount": 4721,
           "title": "Boost Your .NET Projects with Spargine: LINQ to DB Collection Writes, Transactions, and Queries",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/LINQ-collection-writes-transactions-and-queries.png?fit=1200%2C800&ssl=1"
         },
@@ -477,7 +487,7 @@
           "description": "DotNetTips.Spargine’s MathExtensions provides numeric span operations for sums, averages, minimums, maximums, and one-pass MinMax results, while noting empty-input, overflow, and NaN behavior. It also offers arithmetic, percentage changes, prime testing, and rounding helpers. Results depend on input types and overloads, especially for integer division and rounding behavior.",
           "link": "https://dotnettips.com/2026/12/06/boost-your-net-projects-with-spargine-mathextensions-for-numeric-spans-percentage-changes-and-rounding/",
           "publishedOn": "2026-12-06T07:00:00.000Z",
-          "wordCount": 4536,
+          "wordCount": 4670,
           "title": "Boost Your .NET Projects with Spargine: MathExtensions for Numeric Spans, Percentage Changes, and Rounding",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/Spargine-MathExtensions-for-.NET_.png?fit=1200%2C800&ssl=1"
         },
@@ -535,12 +545,6 @@
           "imageUrl": "https://andrewlock.net/content/images/2026/culture.webp"
         }
       ]
-    },
-    {
-      "title": "sahansera.dev RSS Feed",
-      "feedUrl": "https://sahansera.dev/rss.xml",
-      "siteUrl": "https://sahansera.dev/",
-      "articles": []
     },
     {
       "title": "Alvin Ashcraft's Morning Dew",
@@ -783,9 +787,9 @@
           "description": "In this post, let's see how we can trigger an\n  Azure Logic App (Consumption) workflow when a file is added to a folder\n  on an on-premises machine, using the On-Premises Data Gateway and the\n  File System connector.\n\n\n\n  A Consumption workflow runs in multi-tenant Azure, so it can't see a folder on\n  a machine inside your network. The On-Premises Data Gateway is a\n  Windows service you",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-logic-apps-consumption-file.html",
           "publishedOn": "2026-12-15T22:54:18.000Z",
-          "wordCount": 5402,
+          "wordCount": null,
           "title": "Azure Logic Apps (Consumption): File System Trigger using On-Premises Data Gateway",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixNjm1APgQItwVTH1LNmqwadPB-Mf4bH4HwwZbmRkPTrNM5kQXRkvSMXD4sLUc6ChJwcp7Um-LoXvQcYAHbzMRll0JaIFN1RUqEnYtOCcD-kP8yDYqrMyQTzJn3hp6k30NAx0n_6iGprqJmwkj3w3RNu35pZXSoRaD8kKifhcoWkVYq4eABWf8PXYzM4s/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
