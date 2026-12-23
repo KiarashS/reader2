@@ -194,12 +194,27 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "publishedOn": "2026-12-22T13:00:00.000Z",
+          "wordCount": 8339,
+          "title": "Designing AI Recommendations Users Can Own",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "author": "hello@smashingmagazine.com (Eleanor Hecks)",
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4580,
+          "wordCount": 4599,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -229,7 +244,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8504,
+          "wordCount": 8500,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -289,7 +304,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4705,
+          "wordCount": 4712,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -311,7 +326,7 @@
           "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
           "link": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
           "publishedOn": "2026-12-22T02:19:35.000Z",
-          "wordCount": 9654,
+          "wordCount": 11485,
           "title": "How to Build a Typosquatting Checker for Your Domain in Python",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/a414b3cd-0158-44c4-b660-9c7709db801d.png"
         },
@@ -351,7 +366,7 @@
           "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
           "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
           "publishedOn": "2026-12-18T01:30:53.000Z",
-          "wordCount": 12707,
+          "wordCount": 12674,
           "title": "How to Handle Errors and Retries in n8n Workflows",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
         },
@@ -477,7 +492,7 @@
           "description": "While reviewing code-analysis suggestions in my open-source Spargine libraries, I ran into an unexpected conflict. One analyzer recommended changing a string comparison to string.Compare(). After I applied the change, another analyzer recommended string.Equals(). Here is how I tracked down the conflicting guidance and evaluated the performance of the alternatives. The code checked whether an event … Continue reading Code Analysis: Comparing Strings When Code Analyzers Disagree →",
           "link": "https://dotnettips.com/2026/12/20/code-analysis-comparing-strings-when-code-analyzers-disagree/",
           "publishedOn": "2026-12-20T07:00:00.000Z",
-          "wordCount": 4767,
+          "wordCount": 4743,
           "title": "Code Analysis: Comparing Strings When Code Analyzers Disagree",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/When-String-Analyzers-Disagree.png?fit=1200%2C800&ssl=1"
         },
@@ -487,7 +502,7 @@
           "description": "HttpResponseHeaderExtensions centralizes common HTTP response-header operations in DotNetTips.Spargine.Extensions. It supports adding and retrieving ULID request IDs, reading ETags and named headers, checking header presence, resolving enum values to HTTP names, and parsing Retry-After delays. These helpers simplify diagnostics, header handling, and informed retry policies.",
           "link": "https://dotnettips.com/2026/12/13/boost-your-net-projects-with-spargine-http-response-headers-request-ids-and-retry-delays/",
           "publishedOn": "2026-12-13T07:00:00.000Z",
-          "wordCount": 4424,
+          "wordCount": 4304,
           "title": "Boost Your .NET Projects with Spargine: HTTP Response Headers, Request IDs, and Retry Delays",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/HTTP-response-headers-and-retry-delays.png?fit=1200%2C800&ssl=1"
         },
@@ -497,7 +512,7 @@
           "description": "DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized approaches.",
           "link": "https://dotnettips.com/2026/12/09/boost-your-net-projects-with-spargine-linq-to-db-collection-writes-transactions-and-queries/",
           "publishedOn": "2026-12-09T07:00:00.000Z",
-          "wordCount": 4582,
+          "wordCount": 4587,
           "title": "Boost Your .NET Projects with Spargine: LINQ to DB Collection Writes, Transactions, and Queries",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/LINQ-collection-writes-transactions-and-queries.png?fit=1200%2C800&ssl=1"
         },
@@ -517,7 +532,7 @@
           "description": "Spargine’s FileInfoExtensions provides reliable text-file handling with UTF-8 defaults. WriteAllTextAtomic and CreateTempFileThenMove stage content in a temporary file before replacing the destination, preventing incomplete files. ReadAllTextSafe returns practical fallback text when files are missing or inaccessible. Use explicit error handling when distinguishing missing files from permission failures is necessary.",
           "link": "https://dotnettips.com/2026/12/02/boost-your-net-projects-with-spargine-atomic-file-writes-and-fallback-reads/",
           "publishedOn": "2026-12-02T07:00:00.000Z",
-          "wordCount": 4090,
+          "wordCount": 4095,
           "title": "Boost Your .NET Projects with Spargine: Atomic File Writes and Fallback Reads",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/Atomic-file-writes-and-fallback-reads.png?fit=1200%2C800&ssl=1"
         },
@@ -527,19 +542,9 @@
           "description": "TaskTracker is a component in the Spargine Dev Tool that enhances task management for noncritical background operations. It enables tracking, logging, and waiting for tasks to complete before application shutdown. The API supports dependency injection and offers various methods to register and monitor tasks, ensuring efficient handling of background processes and exceptions.",
           "link": "https://dotnettips.com/2026/11/29/managing-background-tasks-with-spargine-tasktracker/",
           "publishedOn": "2026-11-29T07:00:00.000Z",
-          "wordCount": 5712,
+          "wordCount": 5717,
           "title": "Managing Background Tasks with Spargine TaskTracker",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/ChatGPT-Image-Sep-30-2026-10_13_57-AM.png?fit=1200%2C800&ssl=1"
-        },
-        {
-          "id": "https://dotnettips.com/?p=19080",
-          "author": "David (dotNetDave) McCarter",
-          "description": "Counting rows may seem simple, but the data-access approach can affect both execution time and memory allocations. This benchmark compares Entity Framework Core, compiled EF Core queries, and direct ADO.NET with SQLite to reveal which approach handles frequently executed count operations most efficiently.",
-          "link": "https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/",
-          "publishedOn": "2026-11-22T07:00:00.000Z",
-          "wordCount": 3210,
-          "title": "Database Performance: Counting Rows with EF Core vs. ADO.NET",
-          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-15-2026-01_09_25-PM.png?fit=1200%2C800&ssl=1"
         }
       ]
     },
@@ -549,6 +554,36 @@
       "siteUrl": "https://www.aspsnippets.com/RSS.ashx",
       "articles": [
         {
+          "id": "https://aspsnippets.com/Articles/5761---Install-MicrosoftEntityFrameworkCoreSqlServer-10-Nuget-Package.aspx",
+          "author": null,
+          "description": "Here Mudassar Khan has explained",
+          "link": "https://aspsnippets.com/Articles/5761---Install-MicrosoftEntityFrameworkCoreSqlServer-10-Nuget-Package.aspx",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": null,
+          "title": "5761 - Install Microsoft.EntityFrameworkCore.SqlServer 10 Nuget Package",
+          "imageUrl": null
+        },
+        {
+          "id": "https://aspsnippets.com/Articles/Net-Core-10-Dependency-Injection-in-ASPNet-Core.aspx",
+          "author": null,
+          "description": "Here Mudassar Khan has explained",
+          "link": "https://aspsnippets.com/Articles/Net-Core-10-Dependency-Injection-in-ASPNet-Core.aspx",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": null,
+          "title": ".Net Core 10: Dependency Injection in ASP.Net Core",
+          "imageUrl": null
+        },
+        {
+          "id": "https://aspsnippets.com/Articles/Net-Core-10-Read-Connection-String-inside-Programcs-from-AppSettingsjson-file.aspx",
+          "author": null,
+          "description": "Here Mudassar Khan has explained",
+          "link": "https://aspsnippets.com/Articles/Net-Core-10-Read-Connection-String-inside-Programcs-from-AppSettingsjson-file.aspx",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": null,
+          "title": ".Net Core 10: Read Connection String inside Program.cs from AppSettings.json file",
+          "imageUrl": null
+        },
+        {
           "id": "https://aspsnippets.com/Articles/ASPNet-Core-10-Razor-Pages-Hello-World-Tutorial-with-Sample-Program-example.aspx",
           "author": null,
           "description": "Here Mudassar Khan has explained",
@@ -556,6 +591,16 @@
           "publishedOn": "2026-12-21T00:00:00.000Z",
           "wordCount": null,
           "title": "ASP.Net Core 10 Razor Pages: Hello World Tutorial with Sample Program example",
+          "imageUrl": null
+        },
+        {
+          "id": "https://aspsnippets.com/Articles/ASPNet-Core-10-Sending-AntiForgeryToken-with-AJAX-requests-in-Razor-Pages.aspx",
+          "author": null,
+          "description": "Here Mudassar Khan has explained",
+          "link": "https://aspsnippets.com/Articles/ASPNet-Core-10-Sending-AntiForgeryToken-with-AJAX-requests-in-Razor-Pages.aspx",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": null,
+          "title": "ASP.Net Core 10: Sending AntiForgeryToken with AJAX requests in Razor Pages",
           "imageUrl": null
         }
       ]
@@ -588,6 +633,16 @@
       "feedUrl": "https://www.alvinashcraft.com/feed/",
       "siteUrl": "https://alvinashcraft.com",
       "articles": [
+        {
+          "id": "https://alvinashcraft.com/2026/12/22/dew-drop-december-22-2026-4818/",
+          "author": "Alvin Ashcraft",
+          "description": "Top Links\nAzure Functions Hosted Skills, Meet The Squish (Matt Soucoup)\nClaude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry (Amar Badal)\nQR scanning, photo effects, and live filters in CameraView v9 (Shaun Lawrence)\nAnnouncing GPT-Ada and GPT-6.3 Astra in Mic…",
+          "link": "https://alvinashcraft.com/2026/12/22/dew-drop-december-22-2026-4818/",
+          "publishedOn": "2026-12-22T11:35:38.000Z",
+          "wordCount": 97,
+          "title": "Dew Drop - December 22, 2026 (#4818)",
+          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
+        },
         {
           "id": "https://alvinashcraft.com/2026/12/21/dew-drop-december-21-2026-4817/",
           "author": "Alvin Ashcraft",
@@ -777,16 +832,6 @@
           "wordCount": 97,
           "title": "Dew Drop - November 25, 2026 (#4800)",
           "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
-        },
-        {
-          "id": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
-          "author": "Alvin Ashcraft",
-          "description": "Top Links\nRun local models in your .NET apps with Llama on Windows (Luis Quintanilla)\nVenn: Vector Decision Models - Typed decisions over embeddings you already have (Mark Russinovich)\nIntroducing the Syncfusion .NET Document Chunking Library for AI Applications (Kavitha Muralith…",
-          "link": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
-          "publishedOn": "2026-11-24T11:32:13.000Z",
-          "wordCount": 97,
-          "title": "Dew Drop - November 24, 2026 (#4799)",
-          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
         }
       ]
     },
@@ -819,12 +864,22 @@
       "siteUrl": "https://jaliyaudagedara.blogspot.com/",
       "articles": [
         {
+          "id": "https://jaliyaudagedara.blogspot.com/2026/12/c-adding-string-overload-can-silently.html",
+          "author": null,
+          "description": "In this post, let's have a look at how adding a string overload to a method that takes a JsonNode silently move existing calls to the new overload. There is no compile error.\n\nI am targeting .NET 11 (latest as of today, it will change), with no extra NuGet packages.\n\nWhere we start\n\nSay we have a method that takes a JsonNode. To keep it simple, it just tells us it was called.\n\n\nusing",
+          "link": "https://jaliyaudagedara.blogspot.com/2026/12/c-adding-string-overload-can-silently.html",
+          "publishedOn": "2026-12-22T10:28:57.420Z",
+          "wordCount": 4629,
+          "title": "C#: Adding a string Overload Can Silently Change Which Method Gets Called",
+          "imageUrl": null
+        },
+        {
           "id": "https://jaliyaudagedara.blogspot.com/2026/12/azure-logic-apps-consumption-file.html",
           "author": null,
           "description": "In this post, let's see how we can trigger an\n  Azure Logic App (Consumption) workflow when a file is added to a folder\n  on an on-premises machine, using the On-Premises Data Gateway and the\n  File System connector.\n\n\n\n  A Consumption workflow runs in multi-tenant Azure, so it can't see a folder on\n  a machine inside your network. The On-Premises Data Gateway is a\n  Windows service you",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-logic-apps-consumption-file.html",
           "publishedOn": "2026-12-15T22:54:18.000Z",
-          "wordCount": 5402,
+          "wordCount": 5413,
           "title": "Azure Logic Apps (Consumption): File System Trigger using On-Premises Data Gateway",
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixNjm1APgQItwVTH1LNmqwadPB-Mf4bH4HwwZbmRkPTrNM5kQXRkvSMXD4sLUc6ChJwcp7Um-LoXvQcYAHbzMRll0JaIFN1RUqEnYtOCcD-kP8yDYqrMyQTzJn3hp6k30NAx0n_6iGprqJmwkj3w3RNu35pZXSoRaD8kKifhcoWkVYq4eABWf8PXYzM4s/w1200-h630-p-k-no-nu/image.png"
         },
@@ -834,7 +889,7 @@
           "description": "In this post, let's have a look at how we can add an Azure App Service Hybrid Connection to a web app when the Azure Relay namespace that owns it lives in a different subscription.\n\nI had a web app in Subscription A that needed to reach an on-premises server. There was already a Hybrid Connection for that server, used by another web app. I was thinking I could use that, but the Azure Portal",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
           "publishedOn": "2026-12-08T00:17:48.000Z",
-          "wordCount": 4834,
+          "wordCount": 4843,
           "title": "Azure App Service: Adding a Hybrid Connection from a Relay in Another Subscription",
           "imageUrl": null
         },
@@ -847,16 +902,6 @@
           "wordCount": 5051,
           "title": "Azure CLI: Working with Multiple Tenants Side by Side using AZURE_CONFIG_DIR",
           "imageUrl": null
-        },
-        {
-          "id": "https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html",
-          "author": null,
-          "description": "In&nbsp;Microsoft Ignite 2026,&nbsp;there are a lot of new announcements for Azure Functions:&nbsp;What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026.One of them is the\n  Durable Task extension for Microsoft Agent Framework going GA.\n\n\n\n  Earlier I blogged about running agents on Azure Functions\n  (with Durable Functions,\n  with Durable Task Scheduler)\n  and",
-          "link": "https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html",
-          "publishedOn": "2026-11-22T05:06:00.000Z",
-          "wordCount": 5301,
-          "title": "Microsoft Agent Framework: Durable Workflows on Azure Functions with .NET",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7_uwqFlZ9xrPF6BJtto01U7XY1M1urjyVJF2_VUWJlPIfqMTdGMqmxS2qLPX0yRvSAvQDLNIAWkDsJUYq8u-gJ4EfpI_RA8odoaS_0S5mmRo8TN8Fr04TfEWfxkx0w_Z23oCXfzFO_m9v39yu2-IHhuCtUZ_9HJwFzX65Ngye3IfPPL4oVTXgFpvAIds/w1200-h630-p-k-no-nu/image.png"
         }
       ]
     },

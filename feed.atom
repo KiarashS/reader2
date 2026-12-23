@@ -2,10 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-22T06:20:01.496Z</updated>
+    <updated>2026-12-23T05:40:23.503Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Designing AI Recommendations Users Can Own]]></title>
+        <id>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</id>
+        <link href="https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Victor Yocco)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dew Drop - December 22, 2026 (#4818)]]></title>
+        <id>https://alvinashcraft.com/2026/12/22/dew-drop-december-22-2026-4818/</id>
+        <link href="https://alvinashcraft.com/2026/12/22/dew-drop-december-22-2026-4818/"/>
+        <updated>2026-12-22T11:35:38.000Z</updated>
+        <summary type="html"><![CDATA[Top Links
+Azure Functions Hosted Skills, Meet The Squish (Matt Soucoup)
+Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry (Amar Badal)
+QR scanning, photo effects, and live filters in CameraView v9 (Shaun Lawrence)
+Announcing GPT-Ada and GPT-6.3 Astra in Mic…]]></summary>
+        <author>
+            <name>Alvin Ashcraft</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[C#: Adding a string Overload Can Silently Change Which Method Gets Called]]></title>
+        <id>https://jaliyaudagedara.blogspot.com/2026/12/c-adding-string-overload-can-silently.html</id>
+        <link href="https://jaliyaudagedara.blogspot.com/2026/12/c-adding-string-overload-can-silently.html"/>
+        <updated>2026-12-22T10:28:57.420Z</updated>
+        <summary type="html"><![CDATA[In this post, let's have a look at how adding a string overload to a method that takes a JsonNode silently move existing calls to the new overload. There is no compile error.
+
+I am targeting .NET 11 (latest as of today, it will change), with no extra NuGet packages.
+
+Where we start
+
+Say we have a method that takes a JsonNode. To keep it simple, it just tells us it was called.
+
+
+using]]></summary>
+        <author>
+            <name>Jaliya's Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Typosquatting Checker for Your Domain in Python]]></title>
         <id>6b29de3858e6c952daccef9c</id>
@@ -14,6 +57,36 @@
         <summary type="html"><![CDATA[In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If]]></summary>
         <author>
             <name>Furqan Ashraf</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[5761 - Install Microsoft.EntityFrameworkCore.SqlServer 10 Nuget Package]]></title>
+        <id>https://aspsnippets.com/Articles/5761---Install-MicrosoftEntityFrameworkCoreSqlServer-10-Nuget-Package.aspx</id>
+        <link href="https://aspsnippets.com/Articles/5761---Install-MicrosoftEntityFrameworkCoreSqlServer-10-Nuget-Package.aspx"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here Mudassar Khan has explained]]></summary>
+        <author>
+            <name>ASPSnippets RSS Feed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[.Net Core 10: Dependency Injection in ASP.Net Core]]></title>
+        <id>https://aspsnippets.com/Articles/Net-Core-10-Dependency-Injection-in-ASPNet-Core.aspx</id>
+        <link href="https://aspsnippets.com/Articles/Net-Core-10-Dependency-Injection-in-ASPNet-Core.aspx"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here Mudassar Khan has explained]]></summary>
+        <author>
+            <name>ASPSnippets RSS Feed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[.Net Core 10: Read Connection String inside Program.cs from AppSettings.json file]]></title>
+        <id>https://aspsnippets.com/Articles/Net-Core-10-Read-Connection-String-inside-Programcs-from-AppSettingsjson-file.aspx</id>
+        <link href="https://aspsnippets.com/Articles/Net-Core-10-Read-Connection-String-inside-Programcs-from-AppSettingsjson-file.aspx"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here Mudassar Khan has explained]]></summary>
+        <author>
+            <name>ASPSnippets RSS Feed</name>
         </author>
     </entry>
     <entry>
@@ -44,6 +117,16 @@ OpenAI says …]]></summary>
         <title type="html"><![CDATA[ASP.Net Core 10 Razor Pages: Hello World Tutorial with Sample Program example]]></title>
         <id>https://aspsnippets.com/Articles/ASPNet-Core-10-Razor-Pages-Hello-World-Tutorial-with-Sample-Program-example.aspx</id>
         <link href="https://aspsnippets.com/Articles/ASPNet-Core-10-Razor-Pages-Hello-World-Tutorial-with-Sample-Program-example.aspx"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here Mudassar Khan has explained]]></summary>
+        <author>
+            <name>ASPSnippets RSS Feed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ASP.Net Core 10: Sending AntiForgeryToken with AJAX requests in Razor Pages]]></title>
+        <id>https://aspsnippets.com/Articles/ASPNet-Core-10-Sending-AntiForgeryToken-with-AJAX-requests-in-Razor-Pages.aspx</id>
+        <link href="https://aspsnippets.com/Articles/ASPNet-Core-10-Sending-AntiForgeryToken-with-AJAX-requests-in-Razor-Pages.aspx"/>
         <updated>2026-12-21T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Here Mudassar Khan has explained]]></summary>
         <author>
@@ -612,19 +695,6 @@ Copilot at Microsoft Ignite: Expand…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dew Drop - November 24, 2026 (#4799)]]></title>
-        <id>https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/</id>
-        <link href="https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/"/>
-        <updated>2026-11-24T11:32:13.000Z</updated>
-        <summary type="html"><![CDATA[Top Links
-Run local models in your .NET apps with Llama on Windows (Luis Quintanilla)
-Venn: Vector Decision Models - Typed decisions over embeddings you already have (Mark Russinovich)
-Introducing the Syncfusion .NET Document Chunking Library for AI Applications (Kavitha Muralith…]]></summary>
-        <author>
-            <name>Alvin Ashcraft</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Invariant culture string interpolation with [InterpolatedStringHandler]]]></title>
         <id>https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/</id>
         <link href="https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/"/>
@@ -642,34 +712,6 @@ Introducing the Syncfusion .NET Document Chunking Library for AI Applications (K
         <summary type="html"><![CDATA[<p><img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"></p>]]></summary>
         <author>
             <name>Peter Ritchie's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Database Performance: Counting Rows with EF Core vs. ADO.NET]]></title>
-        <id>https://dotnettips.com/?p=19080</id>
-        <link href="https://dotnettips.com/2026/11/22/database-performance-counting-rows-with-ef-core-vs-ado-net/"/>
-        <updated>2026-11-22T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Counting rows may seem simple, but the data-access approach can affect both execution time and memory allocations. This benchmark compares Entity Framework Core, compiled EF Core queries, and direct ADO.NET with SQLite to reveal which approach handles frequently executed count operations most efficiently.]]></summary>
-        <author>
-            <name>David (dotNetDave) McCarter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Agent Framework: Durable Workflows on Azure Functions with .NET]]></title>
-        <id>https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html</id>
-        <link href="https://jaliyaudagedara.blogspot.com/2026/11/microsoft-agent-framework-durable.html"/>
-        <updated>2026-11-22T05:06:00.000Z</updated>
-        <summary type="html"><![CDATA[In&nbsp;Microsoft Ignite 2026,&nbsp;there are a lot of new announcements for Azure Functions:&nbsp;What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026.One of them is the
-  Durable Task extension for Microsoft Agent Framework going GA.
-
-
-
-  Earlier I blogged about running agents on Azure Functions
-  (with Durable Functions,
-  with Durable Task Scheduler)
-  and]]></summary>
-        <author>
-            <name>Jaliya's Blog</name>
         </author>
     </entry>
     <entry>
