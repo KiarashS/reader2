@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-27T05:17:19.989Z</updated>
+    <updated>2026-12-28T05:48:08.393Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[UX Chronicles: What the H-E-B App Gets Right and Where It Falls Short]]></title>
+        <id>https://dotnettips.com/?p=19474</id>
+        <link href="https://dotnettips.com/2026/12/27/ux-chronicles-what-the-h-e-b-app-gets-right-and-where-it-falls-short/"/>
+        <updated>2026-12-27T07:11:00.000Z</updated>
+        <summary type="html"><![CDATA[The My H-E-B app simplifies shopping and pharmacy tasks through product locations, organized lists, digital savings, prescription refills, prepayment, and downloadable records. However, unreliable inventory information, awkward coupon checkout, separate pharmacy login, and unclear refill statuses create friction. The article urges software teams to design complete workflows, especially when tasks stall.]]></summary>
+        <author>
+            <name>David (dotNetDave) McCarter</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Orchestrating My Govee Christmas Lights Using the GitHub Copilot App]]></title>
         <id>https://blog.codewithdan.com/orchestrating-my-christmas-lights-with-github-copilot/</id>
@@ -727,18 +737,6 @@ Create and…]]></summary>
         <summary type="html"><![CDATA[TaskTracker is a component in the Spargine Dev Tool that enhances task management for noncritical background operations. It enables tracking, logging, and waiting for tasks to complete before application shutdown. The API supports dependency injection and offers various methods to register and monitor tasks, ensuring efficient handling of background processes and exceptions.]]></summary>
         <author>
             <name>David (dotNetDave) McCarter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Azure CLI: Working with Multiple Tenants Side by Side using AZURE_CONFIG_DIR]]></title>
-        <id>https://jaliyaudagedara.blogspot.com/2026/11/azure-cli-working-with-multiple-tenants.html</id>
-        <link href="https://jaliyaudagedara.blogspot.com/2026/11/azure-cli-working-with-multiple-tenants.html"/>
-        <updated>2026-11-26T18:37:22.231Z</updated>
-        <summary type="html"><![CDATA[In this post, let's have a look at how I work with multiple Azure tenants, signed in with different accounts, at the same time using the Azure CLI.
-
-I use az a lot, and I often work across tenants that belong to different accounts. A single az sign-in can hold more than one account, but it has only one current subscription, and every terminal shares it. Run az account set in one terminal, and]]></summary>
-        <author>
-            <name>Jaliya's Blog</name>
         </author>
     </entry>
     <entry>
