@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader2/index.html</id>
     <title>My RSS Reader 2::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-29T06:47:35.002Z</updated>
+    <updated>2026-12-30T05:51:20.059Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader2/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader2/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Manual Vs. Automated Accessibility Testing: Where Each One Failed Me]]></title>
+        <id>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</id>
+        <link href="https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"/>
+        <updated>2026-12-29T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Mythili Raju)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[UX Chronicles: What the H-E-B App Gets Right and Where It Falls Short]]></title>
         <id>https://dotnettips.com/?p=19474</id>
@@ -910,16 +920,6 @@ Create and…]]></summary>
         <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Cosima Mielke)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Managing Background Tasks with Spargine TaskTracker]]></title>
-        <id>https://dotnettips.com/?p=19202</id>
-        <link href="https://dotnettips.com/2026/11/29/managing-background-tasks-with-spargine-tasktracker/"/>
-        <updated>2026-11-29T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[TaskTracker is a component in the Spargine Dev Tool that enhances task management for noncritical background operations. It enables tracking, logging, and waiting for tasks to complete before application shutdown. The API supports dependency injection and offers various methods to register and monitor tasks, ensuring efficient handling of background processes and exceptions.]]></summary>
-        <author>
-            <name>David (dotNetDave) McCarter</name>
         </author>
     </entry>
 </feed>
