@@ -120,16 +120,6 @@
           "wordCount": 3751,
           "title": "translate3d()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396152",
-          "author": "Geoff Graham",
-          "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/expanded-font-fallbacks/",
-          "publishedOn": "2026-12-02T15:03:43.000Z",
-          "wordCount": 2510,
-          "title": "Expanded Font Fallbacks",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
         }
       ]
     },
@@ -138,6 +128,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
+          "link": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "publishedOn": "2026-12-31T09:00:00.000Z",
+          "wordCount": 4515,
+          "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
           "author": "hello@smashingmagazine.com (Mythili Raju)",
@@ -174,7 +179,7 @@
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4576,
+          "wordCount": 4702,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -204,7 +209,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8503,
+          "wordCount": 8512,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -306,7 +311,7 @@
           "description": "The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En",
           "link": "https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/",
           "publishedOn": "2026-12-23T19:16:32.000Z",
-          "wordCount": 3040,
+          "wordCount": 3041,
           "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5dfa3725066598ab2752cc5d/45234040-359f-4254-af3a-dc7574f4a8de.png"
         },
@@ -316,7 +321,7 @@
           "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
           "link": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
           "publishedOn": "2026-12-23T16:04:14.000Z",
-          "wordCount": 7583,
+          "wordCount": 7615,
           "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/bc56a92e-06bd-4fb0-befc-92ffe422aeff.png"
         },
@@ -386,16 +391,6 @@
           "wordCount": 660,
           "title": "Things That Caught My Attention Last Week - December 7",
           "imageUrl": "../assets/caught-i.png"
-        },
-        {
-          "id": "http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026",
-          "author": null,
-          "description": "<p><img src=\"../assets/caught-i.png\" class=\"img-fluid\" alt=\"caught-my-i\"></p>",
-          "link": "http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": 764,
-          "title": "Things That Caught My Attention Last Week - November 30",
-          "imageUrl": "../assets/caught-i.png"
         }
       ]
     },
@@ -417,12 +412,22 @@
       "siteUrl": "https://dotnettips.com",
       "articles": [
         {
+          "id": "https://dotnettips.com/?p=19733",
+          "author": "David (dotNetDave) McCarter",
+          "description": "Spargine 10, released January 1, 2027, adds .NET 10 and 11 support, new APIs, validation types, stream and task utilities, hardware-accelerated “Fast” methods, benchmarks, and extensive tests. The release delivers major performance and allocation improvements, introduces breaking namespace changes, and invites community feedback, contributions, and sponsorship through GitHub.",
+          "link": "https://dotnettips.com/2027/01/01/coding-faster-with-dotnettips-com-spargine-10-january-2027-release/",
+          "publishedOn": "2027-01-01T16:00:00.000Z",
+          "wordCount": 5156,
+          "title": "Coding Faster with dotNetTips.com Spargine 10: January 2027 Release",
+          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/Spargine-Jan-2027-Release.png?fit=1200%2C800&ssl=1"
+        },
+        {
           "id": "https://dotnettips.com/?p=19474",
           "author": "David (dotNetDave) McCarter",
           "description": "The My H-E-B app simplifies shopping and pharmacy tasks through product locations, organized lists, digital savings, prescription refills, prepayment, and downloadable records. However, unreliable inventory information, awkward coupon checkout, separate pharmacy login, and unclear refill statuses create friction. The article urges software teams to design complete workflows, especially when tasks stall.",
           "link": "https://dotnettips.com/2026/12/27/ux-chronicles-what-the-h-e-b-app-gets-right-and-where-it-falls-short/",
           "publishedOn": "2026-12-27T07:11:00.000Z",
-          "wordCount": 5102,
+          "wordCount": 5001,
           "title": "UX Chronicles: What the H-E-B App Gets Right and Where It Falls Short",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/H-E-B-App-UX_-Groceries-and-Prescriptions.png?fit=1200%2C800&ssl=1"
         },
@@ -432,7 +437,7 @@
           "description": "While reviewing code-analysis suggestions in my open-source Spargine libraries, I ran into an unexpected conflict. One analyzer recommended changing a string comparison to string.Compare(). After I applied the change, another analyzer recommended string.Equals(). Here is how I tracked down the conflicting guidance and evaluated the performance of the alternatives. The code checked whether an event … Continue reading Code Analysis: Comparing Strings When Code Analyzers Disagree →",
           "link": "https://dotnettips.com/2026/12/20/code-analysis-comparing-strings-when-code-analyzers-disagree/",
           "publishedOn": "2026-12-20T07:00:00.000Z",
-          "wordCount": 4677,
+          "wordCount": 4679,
           "title": "Code Analysis: Comparing Strings When Code Analyzers Disagree",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/When-String-Analyzers-Disagree.png?fit=1200%2C800&ssl=1"
         },
@@ -442,7 +447,7 @@
           "description": "HttpResponseHeaderExtensions centralizes common HTTP response-header operations in DotNetTips.Spargine.Extensions. It supports adding and retrieving ULID request IDs, reading ETags and named headers, checking header presence, resolving enum values to HTTP names, and parsing Retry-After delays. These helpers simplify diagnostics, header handling, and informed retry policies.",
           "link": "https://dotnettips.com/2026/12/13/boost-your-net-projects-with-spargine-http-response-headers-request-ids-and-retry-delays/",
           "publishedOn": "2026-12-13T07:00:00.000Z",
-          "wordCount": 4358,
+          "wordCount": 4360,
           "title": "Boost Your .NET Projects with Spargine: HTTP Response Headers, Request IDs, and Retry Delays",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/HTTP-response-headers-and-retry-delays.png?fit=1200%2C800&ssl=1"
         },
@@ -452,7 +457,7 @@
           "description": "DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized approaches.",
           "link": "https://dotnettips.com/2026/12/09/boost-your-net-projects-with-spargine-linq-to-db-collection-writes-transactions-and-queries/",
           "publishedOn": "2026-12-09T07:00:00.000Z",
-          "wordCount": 4641,
+          "wordCount": 4643,
           "title": "Boost Your .NET Projects with Spargine: LINQ to DB Collection Writes, Transactions, and Queries",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/LINQ-collection-writes-transactions-and-queries.png?fit=1200%2C800&ssl=1"
         },
@@ -462,19 +467,9 @@
           "description": "DotNetTips.Spargine’s MathExtensions provides numeric span operations for sums, averages, minimums, maximums, and one-pass MinMax results, while noting empty-input, overflow, and NaN behavior. It also offers arithmetic, percentage changes, prime testing, and rounding helpers. Results depend on input types and overloads, especially for integer division and rounding behavior.",
           "link": "https://dotnettips.com/2026/12/06/boost-your-net-projects-with-spargine-mathextensions-for-numeric-spans-percentage-changes-and-rounding/",
           "publishedOn": "2026-12-06T07:00:00.000Z",
-          "wordCount": 4590,
+          "wordCount": 4592,
           "title": "Boost Your .NET Projects with Spargine: MathExtensions for Numeric Spans, Percentage Changes, and Rounding",
           "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/12/Spargine-MathExtensions-for-.NET_.png?fit=1200%2C800&ssl=1"
-        },
-        {
-          "id": "https://dotnettips.com/?p=19566",
-          "author": "David (dotNetDave) McCarter",
-          "description": "Spargine’s FileInfoExtensions provides reliable text-file handling with UTF-8 defaults. WriteAllTextAtomic and CreateTempFileThenMove stage content in a temporary file before replacing the destination, preventing incomplete files. ReadAllTextSafe returns practical fallback text when files are missing or inaccessible. Use explicit error handling when distinguishing missing files from permission failures is necessary.",
-          "link": "https://dotnettips.com/2026/12/02/boost-your-net-projects-with-spargine-atomic-file-writes-and-fallback-reads/",
-          "publishedOn": "2026-12-02T07:00:00.000Z",
-          "wordCount": 4149,
-          "title": "Boost Your .NET Projects with Spargine: Atomic File Writes and Fallback Reads",
-          "imageUrl": "https://i0.wp.com/dotnettips.com/wp-content/uploads/2026/11/Atomic-file-writes-and-fallback-reads.png?fit=1200%2C800&ssl=1"
         }
       ]
     },
@@ -731,16 +726,6 @@
           "wordCount": 97,
           "title": "Dew Drop - December 3, 2026 (#4805)",
           "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
-        },
-        {
-          "id": "https://alvinashcraft.com/2026/12/02/dew-drop-december-2-2026-4804/",
-          "author": "Alvin Ashcraft",
-          "description": "Top Links\nAzure SDK Release (November 2026) (Sandeep Sen)\nBoldCreate: From Backlog to Pull Request with AI Agents (Yuvaraj Mohan)\nBuild a .NET decision agent with Microsoft Agent Framework and Foundry (Bruno Capuano)\nScott & Mark Learn To… Sysinternals 30th Anniversary (Sc…",
-          "link": "https://alvinashcraft.com/2026/12/02/dew-drop-december-2-2026-4804/",
-          "publishedOn": "2026-12-02T11:41:43.000Z",
-          "wordCount": 97,
-          "title": "Dew Drop - December 2, 2026 (#4804)",
-          "imageUrl": "https://alvinashcraft.com/img/md-light-1024.png"
         }
       ]
     },
@@ -767,7 +752,7 @@
           "description": "In this post, let's have a look at\n    JsonExpressions.NET, an open source .NET library I have just released. It evaluates\n    expressions inside JSON.\n  \n  \n  \n    Say we keep a message template or some configuration as JSON, and a few of\n    its values depend on data we only have at runtime. Replacing placeholders by\n    hand works for simple text, but not when we need a number, an",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/introducing-jsonexpressionsnet-evaluate.html",
           "publishedOn": "2026-12-24T02:36:54.000Z",
-          "wordCount": 4921,
+          "wordCount": null,
           "title": "Introducing JsonExpressions.NET: Evaluate Expressions inside JSON in .NET",
           "imageUrl": null
         },
@@ -777,7 +762,7 @@
           "description": "In this post, let's have a look at how adding a string overload to a method that takes a JsonNode silently move existing calls to the new overload. There is no compile error.\n\nI am targeting .NET 11 (latest as of today, it will change), with no extra NuGet packages.\n\nWhere we start\n\nSay we have a method that takes a JsonNode. To keep it simple, it just tells us it was called.\n\n\nusing",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/c-adding-string-overload-can-silently.html",
           "publishedOn": "2026-12-22T10:28:57.420Z",
-          "wordCount": 4635,
+          "wordCount": null,
           "title": "C#: Adding a string Overload Can Silently Change Which Method Gets Called",
           "imageUrl": null
         },
@@ -787,9 +772,9 @@
           "description": "In this post, let's see how we can trigger an\n  Azure Logic App (Consumption) workflow when a file is added to a folder\n  on an on-premises machine, using the On-Premises Data Gateway and the\n  File System connector.\n\n\n\n  A Consumption workflow runs in multi-tenant Azure, so it can't see a folder on\n  a machine inside your network. The On-Premises Data Gateway is a\n  Windows service you",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-logic-apps-consumption-file.html",
           "publishedOn": "2026-12-15T22:54:18.000Z",
-          "wordCount": 5417,
+          "wordCount": null,
           "title": "Azure Logic Apps (Consumption): File System Trigger using On-Premises Data Gateway",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixNjm1APgQItwVTH1LNmqwadPB-Mf4bH4HwwZbmRkPTrNM5kQXRkvSMXD4sLUc6ChJwcp7Um-LoXvQcYAHbzMRll0JaIFN1RUqEnYtOCcD-kP8yDYqrMyQTzJn3hp6k30NAx0n_6iGprqJmwkj3w3RNu35pZXSoRaD8kKifhcoWkVYq4eABWf8PXYzM4s/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
@@ -797,7 +782,7 @@
           "description": "In this post, let's have a look at how we can add an Azure App Service Hybrid Connection to a web app when the Azure Relay namespace that owns it lives in a different subscription.\n\nI had a web app in Subscription A that needed to reach an on-premises server. There was already a Hybrid Connection for that server, used by another web app. I was thinking I could use that, but the Azure Portal",
           "link": "https://jaliyaudagedara.blogspot.com/2026/12/azure-app-service-adding-hybrid.html",
           "publishedOn": "2026-12-08T00:17:48.000Z",
-          "wordCount": 4847,
+          "wordCount": null,
           "title": "Azure App Service: Adding a Hybrid Connection from a Relay in Another Subscription",
           "imageUrl": null
         }
@@ -894,12 +879,6 @@
       "title": "yizhang82’s blog",
       "feedUrl": "https://yizhang82.dev/feed",
       "siteUrl": "http://yizhang82.dev/",
-      "articles": []
-    },
-    {
-      "title": ".NET Archives - {coding}Sight",
-      "feedUrl": "https://codingsight.com/category/net/feed/",
-      "siteUrl": "https://codingsight.com/category/net/",
       "articles": []
     },
     {
